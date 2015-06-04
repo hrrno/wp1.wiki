@@ -2,11 +2,11 @@
 
 The broad set of deployment targets of the HRR project requires an adaptive strategy to leverage the full capabilities of our partners.
 
-Delivering tailored low-surface area installations for secure computing installations, and stess-free packages for easy uptake for non-technical users, will require a variety of independent services, capabilities, and compliance.  These diverse requirements have been decomposed into a set of components.  These components will be delivered in isolation, and conjunction, by various partners depending on the goals and capabilities of that particular installation.
+Delivering tailored low-surface area installations for secure computing installations, and stess-free packages for easy uptake for non-technical users, will require a variety of independent services, capabilities, and compliance.  These diverse requirements have been decomposed into a set of components to be delivered by various providers.  
 
 ### Provider components:
 
-Each of these components will be delivered by different partners. depending on the 
+Each of these components will be delivered by different partners. These components will be delivered in isolation, and conjunction, depending on the goals and capabilities of that particular installation.
 
 #### Authority
 
