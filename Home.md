@@ -1,3 +1,15 @@
-HRR WP1 is the first work package for the Health Registries for Research.
+# HRR WP1 Wiki
 
-This wiki marshals resources, discussions, planning, and tools for the work package team.
+HRR WP1 is the first work package for the Health Registries for Research project.
+
+This wiki marshals resources, discussions, planning, and tools for the work package team. 
+
+
+***
+
+
+WP1 homepage: https://github.com/hrrno/wp1
+
+Metadata repository: https://github.com/hrrno/metadata
+
+Primary development project: https://github.com/hrrno/datamunger
