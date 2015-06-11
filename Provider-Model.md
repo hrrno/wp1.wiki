@@ -4,13 +4,16 @@ The broad set of deployment targets of the HRR project requires an adaptive stra
 
 Delivering tailored low-surface area installations for secure computing installations, and stess-free packages for easy uptake for non-technical users, will require a variety of independent services, capabilities, and compliance.  These diverse requirements have been decomposed into a set of components to be delivered by various providers.  
 
-### Provider components:
-
-Each of these components will be delivered by different partners. These components will be delivered in isolation, and conjunction, depending on the goals and capabilities of that particular installation.
-
 
 ***
 
+### Provider components:
+
+Each of these components will be delivered by different partners. These components will be delivered in isolation, and conjunction, depending on the goals and capabilities of that particular installation:  
+
+
+  
+  
 
 #### Authority
 
@@ -63,4 +66,3 @@ Structural metadata and publication metadata for datasets and their underlying f
 Support systems for research portals.  Galaxy and others.
 
 Tooling for online data analysis, project management, tool sharing, and competence transmission across institutions and projects.  [Science gateways](http://sciencegateways.org/what-is-a-science-gateway/) like [Galaxy](https://galaxyproject.org/), and other platform-sharing initiatives, will enable using best-of-breed online solutions while deepening connections to the broader global research community.  
-
