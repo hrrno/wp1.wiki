@@ -62,5 +62,5 @@ Structural metadata and publication metadata for datasets and their underlying f
 
 Support systems for research portals.  Galaxy and others.
 
-Tooling for online data analysis, project management, tool sharing, and competence transmission across institutions and projects.  [Galaxy](https://galaxyproject.org/) and other platform-sharing initiatives will enable best-of-breed solutions and cross-connections to global research activities and tools.
+Tooling for online data analysis, project management, tool sharing, and competence transmission across institutions and projects.  [Science gateways](http://sciencegateways.org/what-is-a-science-gateway/) like [Galaxy](https://galaxyproject.org/), and other platform-sharing initiatives, will enable using best-of-breed online solutions while deepening connections to the broader global research community.  
 
