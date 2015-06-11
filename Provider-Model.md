@@ -66,3 +66,5 @@ Structural metadata and publication metadata for datasets and their underlying f
 Support systems for research portals.  Galaxy and others.
 
 Tooling for online data analysis, project management, tool sharing, and competence transmission across institutions and projects.  [Science gateways](http://sciencegateways.org/what-is-a-science-gateway/) like [Galaxy](https://galaxyproject.org/), and other platform-sharing initiatives, will enable using best-of-breed online solutions while deepening connections to the broader global research community.  
+
+Some gateway directories:  [XSEDE](https://www.xsede.org/web/guest/gateways-listing), [NERSC](http://portal.nersc.gov/), [Catania](http://www.catania-science-gateways.it/science-gateways)
