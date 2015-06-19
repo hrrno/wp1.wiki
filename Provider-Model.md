@@ -12,7 +12,7 @@ Delivering tailored low-surface area installations for secure computing installa
 Each of these components will be delivered by different partners. These components will be delivered in isolation, and conjunction, depending on the goals and capabilities of that particular installation:  
 
 
-  
+![Provider model](https://raw.githubusercontent.com/hrrno/wp1/working/ProviderModel.png)
   
 
 #### Authority
