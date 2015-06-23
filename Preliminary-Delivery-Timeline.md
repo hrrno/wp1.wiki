@@ -44,6 +44,17 @@ Rough project breakdown through 2018.
       <td></td>
     </tr>
     <tr>
+      <td>&nbsp;&nbsp;&nbsp;&nbsp;Winter - 30.11.15</td>
+      <td>Cross-NIPH Pseudonymization API</td>
+      <td align="center">Partner</td>
+      <td align="right">1</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td colspan="2"><em>Deployment of a cross-NIPH capable pseudonymization and identity service.  Provides stable pre- and post-facto identity operations and fundamental privacy controls on a broad array of identity operations, per register, per project, per query.</em></td>
+      <td></td>
+    </tr>
+    <tr>
       <td>&nbsp;&nbsp;&nbsp;&nbsp;Winter - 30.12.15</td>
       <td>Secure Access Solution</td>
       <td align="center">Partner</td>
