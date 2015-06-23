@@ -15,7 +15,8 @@ Useful links:
 
 [Breakdown of the project by user, location, and goal](https://github.com/hrrno/wp1/wiki/Functional-Overview)
 
- [Provider model overview](https://github.com/hrrno/wp1/wiki/Provider-Model)
+[Provider model overview](https://github.com/hrrno/wp1/wiki/Provider-Model)
+
 [Metadata repository](https://github.com/hrrno/metadata)
 
 [Primary development project](https://github.com/hrrno/datamunger)
