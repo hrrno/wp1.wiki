@@ -35,8 +35,8 @@ Rough project breakdown through 2018.
     <tr>
       <td>&nbsp;&nbsp;&nbsp;&nbsp;Fall - 30.10.15</td>
       <td>Core Metadata Delivery</td>
-      <td align="center">Partner</td>
-      <td align="right">1</td>
+      <td align="center">EUTRO</td>
+      <td align="right">3</td>
     </tr>
     <tr>
       <td></td>
@@ -46,8 +46,8 @@ Rough project breakdown through 2018.
     <tr>
       <td>&nbsp;&nbsp;&nbsp;&nbsp;Winter - 30.11.15</td>
       <td>Cross-NIPH Pseudonymization API</td>
-      <td align="center">Partner</td>
-      <td align="right">1</td>
+      <td align="center">mMFR</td>
+      <td align="right">5, 7, 8, 10</td>
     </tr>
     <tr>
       <td></td>
@@ -57,8 +57,8 @@ Rough project breakdown through 2018.
     <tr>
       <td>&nbsp;&nbsp;&nbsp;&nbsp;Winter - 30.12.15</td>
       <td>Secure Access Solution</td>
-      <td align="center">Partner</td>
-      <td align="right">1</td>
+      <td align="center">Security WP, FEIDE</td>
+      <td align="right">4</td>
     </tr>
     <tr>
       <td></td>
@@ -72,7 +72,7 @@ Rough project breakdown through 2018.
       <td>&nbsp;&nbsp;&nbsp;&nbsp;Spring - 30.03.16</td>
       <td>Secure Linkage</td>
       <td align="center">Partner</td>
-      <td align="right">1</td>
+      <td align="right">8</td>
     </tr>
     <tr>
       <td></td>
@@ -83,7 +83,7 @@ Rough project breakdown through 2018.
       <td>&nbsp;&nbsp;&nbsp;&nbsp;Summer - 30.05.16</td>
       <td>File ordering beta</td>
       <td align="center">Partner</td>
-      <td align="right">1</td>
+      <td align="right">5, 6, 7</td>
     </tr>
     <tr>
       <td></td>
@@ -94,7 +94,7 @@ Rough project breakdown through 2018.
       <td>&nbsp;&nbsp;&nbsp;&nbsp;Fall - 30.09.16</td>
       <td>Signed Concession Receipts</td>
       <td align="center">Partner</td>
-      <td align="right">1</td>
+      <td align="right">5, 6, 7, 8</td>
     </tr>
     <tr>
       <td></td>
@@ -105,7 +105,7 @@ Rough project breakdown through 2018.
       <td>&nbsp;&nbsp;&nbsp;&nbsp;Winter - 15.10.16</td>
       <td>Technical Information System Prototype</td>
       <td align="center"> </td>
-      <td align="right">1</td>
+      <td align="right">3, 5(?), 6, 10</td>
     </tr>
     <tr>
       <td></td>
@@ -116,7 +116,7 @@ Rough project breakdown through 2018.
       <td>&nbsp;&nbsp;&nbsp;&nbsp;Winter - 30.12.16</td>
       <td>Complete per-Order Metadata Generation</td>
       <td align="center"> </td>
-      <td align="right">1</td>
+      <td align="right">5, 6, 7, 8</td>
     </tr>
     <tr>
       <td></td>
