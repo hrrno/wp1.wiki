@@ -18,6 +18,9 @@ Rough project breakdown through 2018.
       <td colspan="4"><strong>2015</strong></td>
     </tr>
     <tr>
+      <td colspan="4"></td>
+    </tr>
+    <tr>
       <td>&nbsp;&nbsp;&nbsp;&nbsp;Fall - 30.10.15</td>
       <td>Core Metadata Delivery</td>
       <td align="center">EUTRO</td>
@@ -54,7 +57,13 @@ Rough project breakdown through 2018.
       <td colspan="4"></td>
     </tr>
     <tr>
+      <td colspan="4"></td>
+    </tr>
+    <tr>
       <td colspan="4"><strong>2016</strong></td>
+    </tr>
+    <tr>
+      <td colspan="4"></td>
     </tr>
     <tr>
       <td>&nbsp;&nbsp;&nbsp;&nbsp;Spring - 30.03.16</td>
@@ -115,7 +124,13 @@ Rough project breakdown through 2018.
       <td colspan="4"></td>
     </tr>
     <tr>
+      <td colspan="4"></td>
+    </tr>
+    <tr>
       <td colspan="4"><strong>2017</strong></td>
+    </tr>
+    <tr>
+      <td colspan="4"></td>
     </tr>
     <tr>
       <td>&nbsp;&nbsp;&nbsp;&nbsp;Summer - 30.10.17</td>
@@ -143,7 +158,13 @@ Rough project breakdown through 2018.
       <td colspan="4"></td>
     </tr>
     <tr>
+      <td colspan="4"></td>
+    </tr>
+    <tr>
       <td colspan="4"><strong>2018</strong></td>
+    </tr>
+    <tr>
+      <td colspan="4"></td>
     </tr>
     <tr>
       <td>&nbsp;&nbsp;&nbsp;&nbsp;Fall - 30.10.18</td>
