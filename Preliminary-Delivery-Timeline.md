@@ -36,10 +36,35 @@
       <td></td>
     </tr>
     <tr>
-      <td colspan="4"><strong>2015</strong></td>
+      <td colspan="4"><strong>2016</strong></td>
     </tr>
     <tr>
-      <td>&nbsp;&nbsp;&nbsp;&nbsp;Fall - 30.10.15</td>
+      <td>&nbsp;&nbsp;&nbsp;&nbsp;Spring - 30.10.15</td>
+      <td>Metadata delivery demo</td>
+      <td align="center">Partner</td>
+      <td align="right">1</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td colspan="2"><em>Deliverable detailed description...</em></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>&nbsp;&nbsp;&nbsp;&nbsp;Summer - 30.10.15</td>
+      <td>Metadata delivery demo</td>
+      <td align="center">Partner</td>
+      <td align="right">1</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td colspan="2"><em>Deliverable detailed description...</em></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td colspan="4"><strong>2017</strong></td>
+    </tr>
+    <tr>
+      <td>&nbsp;&nbsp;&nbsp;&nbsp;Summer - 30.10.15</td>
       <td>Metadata delivery demo</td>
       <td align="center">Partner</td>
       <td align="right">1</td>
@@ -61,7 +86,7 @@
       <td></td>
     </tr>
     <tr>
-      <td colspan="4"><strong>2015</strong></td>
+      <td colspan="4"><strong>2018</strong></td>
     </tr>
     <tr>
       <td>&nbsp;&nbsp;&nbsp;&nbsp;Fall - 30.10.15</td>
@@ -75,32 +100,7 @@
       <td></td>
     </tr>
     <tr>
-      <td>&nbsp;&nbsp;&nbsp;&nbsp;Fall - 30.10.15</td>
-      <td>Metadata delivery demo</td>
-      <td align="center">Partner</td>
-      <td align="right">1</td>
-    </tr>
-    <tr>
-      <td></td>
-      <td colspan="2"><em>Deliverable detailed description...</em></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td colspan="4"><strong>2015</strong></td>
-    </tr>
-    <tr>
-      <td>&nbsp;&nbsp;&nbsp;&nbsp;Fall - 30.10.15</td>
-      <td>Metadata delivery demo</td>
-      <td align="center">Partner</td>
-      <td align="right">1</td>
-    </tr>
-    <tr>
-      <td></td>
-      <td colspan="2"><em>Deliverable detailed description...</em></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>&nbsp;&nbsp;&nbsp;&nbsp;Fall - 30.10.15</td>
+      <td>&nbsp;&nbsp;&nbsp;&nbsp;Winter - 30.10.15</td>
       <td>Metadata delivery demo</td>
       <td align="center">Partner</td>
       <td align="right">1</td>
