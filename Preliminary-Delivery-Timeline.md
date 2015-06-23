@@ -86,6 +86,11 @@ Rough project breakdown through 2018.
       <td align="right">1</td>
     </tr>
     <tr>
+      <td></td>
+      <td colspan="2"><em>Verifiable, signed, receipts of cross-register linkage and data operations.  Combines with file ordering to provide an authority chain.</em></td>
+      <td></td>
+    </tr>
+    <tr>
       <td>&nbsp;&nbsp;&nbsp;&nbsp;Winter - 15.10.16</td>
       <td>Technical Information System Prototype</td>
       <td align="center"> </td>
@@ -94,11 +99,6 @@ Rough project breakdown through 2018.
     <tr>
       <td></td>
       <td colspan="2"><em>A clickable prototype version of the proposed Technical Information System covering broad functionality for researchers emphasising integration and accommodating resources from Kunnskapssenteret regarding large information databases.</em></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td colspan="2"><em>Verifiable, signed, receipts of cross-register linkage and data operations.  Combines with file ordering to provide an authority chain.</em></td>
       <td></td>
     </tr>
     <tr>
