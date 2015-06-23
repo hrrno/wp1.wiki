@@ -34,17 +34,17 @@ Rough project breakdown through 2018.
     </tr>
     <tr>
       <td>&nbsp;&nbsp;&nbsp;&nbsp;Fall - 30.10.15</td>
-      <td>Metadata delivery demo</td>
+      <td>Core Metadata Delivery</td>
       <td align="center">Partner</td>
       <td align="right">1</td>
     </tr>
     <tr>
       <td></td>
-      <td colspan="2"><em>Deliverable detailed description...</em></td>
+      <td colspan="2"><em>Metadata publishing format between FHI &amp; EUTRO determined, documented, and demonstrated</em></td>
       <td></td>
     </tr>
     <tr>
-      <td>&nbsp;&nbsp;&nbsp;&nbsp;Fall - 30.10.15</td>
+      <td>&nbsp;&nbsp;&nbsp;&nbsp;Winter - 30.12.15</td>
       <td>Metadata delivery demo</td>
       <td align="center">Partner</td>
       <td align="right">1</td>
