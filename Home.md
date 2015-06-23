@@ -17,6 +17,8 @@ Useful links:
 
 [Provider model overview](https://github.com/hrrno/wp1/wiki/Provider-Model)
 
+[Preliminary timeline](https://github.com/hrrno/wp1/wiki/Preliminary-Delivery-Timeline)
+
 [Metadata repository](https://github.com/hrrno/metadata)
 
 [Primary development project](https://github.com/hrrno/datamunger)
