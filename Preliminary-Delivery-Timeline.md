@@ -69,14 +69,47 @@ Rough project breakdown through 2018.
       <td></td>
     </tr>
     <tr>
-      <td>&nbsp;&nbsp;&nbsp;&nbsp;Summer - 30.5.16</td>
+      <td>&nbsp;&nbsp;&nbsp;&nbsp;Summer - 30.05.16</td>
       <td>File ordering beta</td>
       <td align="center">Partner</td>
       <td align="right">1</td>
     </tr>
     <tr>
       <td></td>
-      <td colspan="2"><em>Ordering of data files for select NIPH registries, beta.  Allow full operations in trial period pending approval of the responsible operators.</em></td>
+      <td colspan="2"><em>Ordering of data files for select NIPH registries, beta.  Allow full operations in trial period pending approval of a launch plan by the responsible operators.</em></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>&nbsp;&nbsp;&nbsp;&nbsp;Fall - 30.09.16</td>
+      <td>Signed Concession Receipts</td>
+      <td align="center">Partner</td>
+      <td align="right">1</td>
+    </tr>
+    <tr>
+      <td>&nbsp;&nbsp;&nbsp;&nbsp;Winter - 15.10.16</td>
+      <td>Technical Information System Prototype</td>
+      <td align="center"> </td>
+      <td align="right">1</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td colspan="2"><em>A clickable prototype version of the proposed Technical Information System covering broad functionality for researchers emphasising integration and accommodating resources from Kunnskapssenteret regarding large information databases.</em></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td colspan="2"><em>Verifiable, signed, receipts of cross-register linkage and data operations.  Combines with file ordering to provide an authority chain.</em></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>&nbsp;&nbsp;&nbsp;&nbsp;Winter - 30.12.16</td>
+      <td>Complete per-Order Metadata Generation</td>
+      <td align="center"> </td>
+      <td align="right">1</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td colspan="2"><em>Dataset rights metadata required for data management plans generated in-line with long-term storage requirements of approved national archives for sensitive data.</em></td>
       <td></td>
     </tr>
     <tr>
