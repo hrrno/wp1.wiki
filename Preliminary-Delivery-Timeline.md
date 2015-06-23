@@ -3,24 +3,6 @@
 Rough project breakdown through 2018.
 
 
-***
-
-  - Access framework
-  - Structural metadata definition
-  - Variable access metadata definition
-  - Variable data quality metadata definition
-  - Blind linkage service
-  - TSD replication
-  - Galaxy integration
-  - File ordering interface x (7,3)
-  - Access management of cross-register joins
-  - Pseudonym-based identity exchange 
-  - Signed concession receipts
-  - 
-
-***
-
-
 <table>
   <tbody>
     <tr>
@@ -175,4 +157,22 @@ Rough project breakdown through 2018.
     </tr>
   </tbody>
 </table>
+
+
+
+***
+
+  - Access framework
+  - Structural metadata definition
+  - Variable access metadata definition
+  - Variable data quality metadata definition
+  - Blind linkage service
+  - TSD replication
+  - Galaxy integration
+  - File ordering interface x (7,3)
+  - Access management of cross-register joins
+  - Pseudonym-based identity exchange 
+  - Signed concession receipts
+  - 
+
 ***
