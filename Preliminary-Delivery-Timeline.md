@@ -1,5 +1,6 @@
-# Preliminary Delivery Timeline
+### Preliminary Delivery Timeline
 
+Rough project breakdown through 2018.
 
 
 <table>
