@@ -71,7 +71,7 @@ Rough project breakdown through 2018.
     <tr>
       <td>&nbsp;&nbsp;&nbsp;&nbsp;Spring - 30.03.16</td>
       <td>Secure Linkage</td>
-      <td align="center">Partner</td>
+      <td align="center">NIPH</td>
       <td align="right">8</td>
     </tr>
     <tr>
@@ -82,7 +82,7 @@ Rough project breakdown through 2018.
     <tr>
       <td>&nbsp;&nbsp;&nbsp;&nbsp;Summer - 30.05.16</td>
       <td>File ordering beta</td>
-      <td align="center">Partner</td>
+      <td align="center">NIPH, pilot</td>
       <td align="right">5, 6, 7</td>
     </tr>
     <tr>
@@ -93,7 +93,7 @@ Rough project breakdown through 2018.
     <tr>
       <td>&nbsp;&nbsp;&nbsp;&nbsp;Fall - 30.09.16</td>
       <td>Signed Concession Receipts</td>
-      <td align="center">Partner</td>
+      <td align="center">NIPH, pilot</td>
       <td align="right">5, 6, 7, 8</td>
     </tr>
     <tr>
@@ -104,7 +104,7 @@ Rough project breakdown through 2018.
     <tr>
       <td>&nbsp;&nbsp;&nbsp;&nbsp;Winter - 15.10.16</td>
       <td>Technical Information System Prototype</td>
-      <td align="center"> </td>
+      <td align="center">NIPH</td>
       <td align="right">3, 5(?), 6, 10</td>
     </tr>
     <tr>
@@ -115,7 +115,7 @@ Rough project breakdown through 2018.
     <tr>
       <td>&nbsp;&nbsp;&nbsp;&nbsp;Winter - 30.12.16</td>
       <td>Complete per-Order Metadata Generation</td>
-      <td align="center"> </td>
+      <td align="center"></td>
       <td align="right">5, 6, 7, 8</td>
     </tr>
     <tr>
@@ -127,7 +127,7 @@ Rough project breakdown through 2018.
       <td colspan="4"><strong>2017</strong></td>
     </tr>
     <tr>
-      <td>&nbsp;&nbsp;&nbsp;&nbsp;Summer - 30.10.15</td>
+      <td>&nbsp;&nbsp;&nbsp;&nbsp;Summer - 30.10.17</td>
       <td>Metadata delivery demo</td>
       <td align="center">Partner</td>
       <td align="right">1</td>
@@ -138,7 +138,7 @@ Rough project breakdown through 2018.
       <td></td>
     </tr>
     <tr>
-      <td>&nbsp;&nbsp;&nbsp;&nbsp;Fall - 30.10.15</td>
+      <td>&nbsp;&nbsp;&nbsp;&nbsp;Fall - 30.10.17</td>
       <td>Metadata delivery demo</td>
       <td align="center">Partner</td>
       <td align="right">1</td>
@@ -152,7 +152,7 @@ Rough project breakdown through 2018.
       <td colspan="4"><strong>2018</strong></td>
     </tr>
     <tr>
-      <td>&nbsp;&nbsp;&nbsp;&nbsp;Fall - 30.10.15</td>
+      <td>&nbsp;&nbsp;&nbsp;&nbsp;Fall - 30.10.18</td>
       <td>Metadata delivery demo</td>
       <td align="center">Partner</td>
       <td align="right">1</td>
@@ -163,7 +163,7 @@ Rough project breakdown through 2018.
       <td></td>
     </tr>
     <tr>
-      <td>&nbsp;&nbsp;&nbsp;&nbsp;Winter - 30.10.15</td>
+      <td>&nbsp;&nbsp;&nbsp;&nbsp;Winter - 30.10.18</td>
       <td>Metadata delivery demo</td>
       <td align="center">Partner</td>
       <td align="right">1</td>
