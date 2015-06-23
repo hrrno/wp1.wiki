@@ -12,6 +12,9 @@ Rough project breakdown through 2018.
       <th align="right">D#</th>
     </tr>
     <tr>
+      <td colspan="4"></td>
+    </tr>
+    <tr>
       <td colspan="4"><strong>2015</strong></td>
     </tr>
     <tr>
@@ -46,6 +49,9 @@ Rough project breakdown through 2018.
       <td></td>
       <td colspan="2"><em>Decision on requirements and standards for secure remote analysis</em></td>
       <td></td>
+    </tr>
+    <tr>
+      <td colspan="4"></td>
     </tr>
     <tr>
       <td colspan="4"><strong>2016</strong></td>
@@ -106,6 +112,9 @@ Rough project breakdown through 2018.
       <td></td>
     </tr>
     <tr>
+      <td colspan="4"></td>
+    </tr>
+    <tr>
       <td colspan="4"><strong>2017</strong></td>
     </tr>
     <tr>
@@ -129,6 +138,9 @@ Rough project breakdown through 2018.
       <td></td>
       <td colspan="2"><em>Deliverable detailed description...</em></td>
       <td></td>
+    </tr>
+    <tr>
+      <td colspan="4"></td>
     </tr>
     <tr>
       <td colspan="4"><strong>2018</strong></td>
