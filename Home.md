@@ -9,13 +9,18 @@ This wiki marshals resources, discussions, planning, and tools for the work pack
 ***
 
 
-WP1 homepage: https://github.com/hrrno/wp1
+Useful links:
 
-Metadata repository: https://github.com/hrrno/metadata
+[WP1 homepage](https://github.com/hrrno/wp1)
 
-Primary development project: https://github.com/hrrno/datamunger
+[Breakdown of the project by user, location, and goal](https://github.com/hrrno/wp1/wiki/Functional-Overview)
 
-Provider model overview: https://github.com/hrrno/wp1/wiki/Provider-Model
+ [Provider model overview](https://github.com/hrrno/wp1/wiki/Provider-Model)
+[Metadata repository](https://github.com/hrrno/metadata)
+
+[Primary development project](https://github.com/hrrno/datamunger)
+
+
 
 File ordering demo website: <a href="http://healthreg.azurewebsites.net/" target="_blank">Beta development site</a>   (*testing and demo only*)
 
