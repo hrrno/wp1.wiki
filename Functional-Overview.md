@@ -24,7 +24,7 @@
 | [NIPH Data Delivery](#niph-data-delivery) | Link register data | [FHI Internal](#fhi-internal), [Internal Integration](#internal-integration), [Service](#service) | [8](#8-data-registry-linkage-protocols) |
 | [External Data Delivery](#external-data-delivery) | Link register data | [FHI Internal](#fhi-internal), [Internal Integration](#internal-integration), [Service](#service) | [8](#8-data-registry-linkage-protocols)  |
 | [Researcher](#researcher) | Order research file online | [EUTRO](#eutro-1) (?), fhi.no, Registries, [Tech Info System](#technical-information-system) | [5](#5-online-research-file-ordering-system)  |
-| [NIPH Data Delivery](#niph-data-delivery) | Process online file order | [DIP](#dip)(?), [FHI Internal](#fhi-internal) | [5](#5-online-research-file-ordering-system)  |
+| [NIPH Data Delivery](#niph-data-delivery) | Process online file order | [DIP](#dip)(?), [FHI Internal](#fhi-internal) | [5](#5-online-research-file-ordering-system), [10](#10-common-protocols-for-validation-studies)  |
 | [Researcher with Data](#researcher-with-data) | Analyze data remotely through secure connection | [TSD](#tsd), RAIRD, [Private Cloud](#private-cloud) | [4](#4-secure-remote-logon),  [5](#5-online-research-file-ordering-system)  |
 | [Researcher with Data](#researcher-with-data)  | Access harmonized coding systems | [Tech Info System](#technical-information-system), [Tools & Methodology Repository](#tools-and-methodology-repository) | [2](#2-code-harmonization-icd6-10-and-registry)  |
 | [Archive](#archive) (Norstore, NSD, [EUTRO](#eutro)) | Adhere to Data Security protocols | Input formats & Data | [7](#7-data-security-protocols-for-niph-registries)  |
