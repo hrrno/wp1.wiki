@@ -2,7 +2,10 @@
 
 An overview over current repositories and data:
 
-### Central Register Metadata
+* [Metadata repository](https://github.com/hrrno/metadata)
+* [Tool repository](https://github.com/hrrno/tools)
+
+### Registry Metadata
 
 Development data available through https://github.com/hrrno/metadata
 
