@@ -13,6 +13,8 @@ Useful links:
 
 [WP1 homepage](https://github.com/hrrno/wp1)
 
+[Important definitions and terms for the project](https://github.com/hrrno/wp1/wiki/Lexicon)
+
 [Breakdown of the project by user, location, and goal](https://github.com/hrrno/wp1/wiki/Functional-Overview)
 
 [Provider model overview](https://github.com/hrrno/wp1/wiki/Provider-Model)
