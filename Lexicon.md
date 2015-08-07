@@ -1,5 +1,7 @@
 ## Ord og begrep
 
+#### Metadata
+
 <dl>
   <dt>Strukturell Metadata</dt>
   <dd>Data som identifiserer strukturen av data og sin tilhørende metadata.
