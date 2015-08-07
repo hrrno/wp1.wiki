@@ -4,7 +4,7 @@
 
 <dl>
   <dt>Strukturell Metadata</dt>
-  <dd>Data som identifiserer strukturen av data og sin tilhørende metadata.
+  <dd>Data som identifiserer strukturen av data og sin tilhørende metadata, for eksampel:
     <dl>
       <dt>Variable navn</dt>
       <dd>Variable navn og acronymer i bruk.</dd>
@@ -18,7 +18,7 @@
   </dd>
 
   <dt>Referanse Metadata</dt>
-  <dd>Beskriver datainnhold og datakvalitet ut i fra brukerens perspektiv.
+  <dd>Beskriver datainnhold og datakvalitet ut i fra brukerens perspektiv, for eksampel:
     <dl>
       <dt>Konseptuell metadata</dt>
       <dd>Beskriver innholdets bruk og praksis implementasjon.</dd>
