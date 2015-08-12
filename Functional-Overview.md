@@ -38,7 +38,7 @@
 Any researcher, affiliated or not, will be able to:
 
   - Access and read registry metadata online
-  - Access and read data quality reports online, with reports detailing:
+  - Access and read data quality reports online (HTML & PDF), with reports detailing:
     - the incidence/frequency of variables to improve their utility
     - change over time of variable usage
     - changes in coding routines and other methodologies related to the data
