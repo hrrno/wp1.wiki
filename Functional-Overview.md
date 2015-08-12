@@ -17,7 +17,7 @@
 | [External Metadata Manager](#external-metadata-manager) | Create variable & data quality documentation | ?, [Internal Integration](#internal-integration), [Service](#service) | [1](#1-improved-data-quality-and-data-documentation-reports-for-niph-registries) |
 | [Researcher](#researcher) | Read variable & data quality documentation | [Tech Info System](#technical-information-system), [Metadata Repository](#metadata-repository) | [1](#1-improved-data-quality-and-data-documentation-reports-for-niph-registries)  |
 | [EUTRO](#eutro) | Retrieve variable documentation | [Metadata Repository](#metadata-repository), [Tech Info System](#technical-information-system) | [1](#1-improved-data-quality-and-data-documentation-reports-for-niph-registries)  |
-| [Researcher](#researcher) | Access register metadata | [Metadata Repository](#metadata-repository), [EUTRO](#eutro-1), [Tech Info System](#technical-information-system) | [3](#3-registry-metadata-available-to-researchers)  |
+| [Qualified Researcher](#researcher) | Access register metadata | [Metadata Repository](#metadata-repository), [EUTRO](#eutro-1), [Tech Info System](#technical-information-system) | [3](#3-registry-metadata-available-to-researchers)  |
 | [EUTRO](#eutro) | Access NIPH Metadata online | [Metadata Repository](#metadata-repository) | [3](#3-registry-metadata-available-to-researchers)  |
 | [NIPH Data Delivery](#niph-data-delivery) | Adhere to Data Security & Linkage protocols | [DIP](#dip)(?), [FHI Internal](#fhi-internal) | [7](#7-data-security-protocols-for-niph-registries), [8](#8-data-registry-linkage-protocols)  |
 | [External Data Delivery](#external-data-delivery) | Adhere to Data Security & Linkage protocols | ?, [Internal Integration](#internal-integration) | [7](#7-data-security-protocols-for-niph-registries), [8](#8-data-registry-linkage-protocols)  |
@@ -33,28 +33,39 @@
 
 ## Target End User
 
-#### Researcher
+#### Researcher (Without Data)
 
-Any qualified researcher satisfying the requirements to handle register data.  They will be able to:
+Any researcher, affiliated or not, will be able to:
 
   - Access and read registry metadata online
-  - Access and read data quality reports online
-    - the reports should show the incidence/frequency of variables to improve their utility
+  - Access and read data quality reports online, with reports detailing:
+    - the incidence/frequency of variables to improve their utility
+    - change over time of variable usage
+    - changes in coding routines and other methodologies related to the data
+
+
+#### Qualified Researcher
+
+A researcher with approval from the appropriate authorities (ethical committees, Datatilsynet, REK, NSD, osv), to handle personally identifiable data.
+
   - Order access to research files online
     - from multiple registries
   - Track the status of their data application
 
 
-#### Researcher with Data
+#### Researcher With Data
 
 After recieving data via HRR infrastructure, a researcher with data will be able to:
 
   - Securely log on to a remote site with access to the data
     - in TSD, RAIRD, Tromsø (?), or private cloud
+  - Review local copies of the data management plan, metadata documentation, and other related information delivered alongside the dataset
   - Analyze that data online using tooling available in their project area
-    - using research portals and toolchains ecosystems like Galaxy
-    - using tools shared through tooling repository
+    - using research portals (ie Galaxy)
+    - using tools shared through tooling repository and from third-part vendors (R, SAS, SPSS, etc)
     - with methodology suport from the methodology repository
+  - Be notified of forth-coming data management responsibilities (handling the 'utløpsdato', anonymization, etc)
+  - Carry out data management responsibilities (deleting data sets, hiding them, locking their folders, etc)
   - Archive their data set for reproduction and verification
     - with individual identifiers stripped and/or 'managed' for long-term storage
 
@@ -64,6 +75,7 @@ After recieving data via HRR infrastructure, a researcher with data will be able
 Health registry employee at NIPH responsible for generating, and curating registry metadata. Should be able to:
 
   - Create documentation on variables
+  - Register methodological metadata (coding practices, etc)
   - Detail the 'data quality' of variables and the registry data collection 
   - Add and remove variables
   - Retrieve historic information on variables
@@ -74,6 +86,7 @@ Health registry employee at NIPH responsible for generating, and curating regist
 Health registry employee responsible for generating, and curating registry metadata.  Should be able to:
 
   - Create documentation on variables
+  - Register methodological metadata (coding practices, etc)
   - Detail the 'data quality' of variables and the registry data collection 
   - Add and remove variables
   - Retrieve historic information on variables
@@ -110,7 +123,8 @@ An HRR partner supporting large facets of the research process, they should be a
     - in a system friendly manner
   - Access NIPH data quality documentation online
   - Recieve updates to metadata in a 'frictionless' manner 
-  
+  - Access anonymous HRR data
+
 
 #### Archive
 
@@ -132,7 +146,8 @@ A doctor with direct patient contact involved in research, should be able to:
 
   - Participate in a validation study 
     - based on common protocols
-    - using medical quality registries (?)
+    - using both central registries and the medical quality registries
+    
 
 
 ## Locations
