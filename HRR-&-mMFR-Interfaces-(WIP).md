@@ -2,6 +2,8 @@
 
 ### pt1: [Registry Documentation](https://github.com/hrrno/wp1/wiki/Functional-Overview#1-improved-data-quality-and-data-documentation-reports-for-niph-registries)
 
+Improved documentation for central health registries for variables, data, and data quality.
+
 Minor overlap (if mMFR will be generating variable documentation): 
 - HRR will have export capabilities to create, or assist in creating, variable documentation
 
@@ -10,6 +12,7 @@ Minor contact:
 
 ### pt2: [Code harmonization](https://github.com/hrrno/wp1/wiki/Functional-Overview#2-code-harmonization-icd6-10-and-registry)
 
+Unifying existing coding systems (ICD6,7,8,9,10,11).
 Strong overlap, but both projects will share directly in improvements in this (challenging), area.
 
 ### pt3: [Metadata Publishing](https://github.com/hrrno/wp1/wiki/Functional-Overview#3-registry-metadata-available-to-researchers)
@@ -43,9 +46,11 @@ Only relevant if mMFR is involved in utleveringsoppdrag:
 
 ### pt7: [Data Security](https://github.com/hrrno/wp1/wiki/Functional-Overview#7-data-security-protocols-for-niph-registries)
 
+HRR has established data security protocols for cross-register data operations.
+
 HRR will ensure the expansion of MFR's identity solution (in abstract form), to the rest of central registers. HRRs data security mandates pure pseudonym identity transactions and establishment.  HRR data security also mandates party-to-party PGP encryption for data in transfer.  These facilities are handled by the register specific HRR installations, integrated with data delivery business functions.
 
-Overlap: strong, already accounted for in mMFRs base design.
+Overlap: strong, but already accounted for in mMFRs base design.
 
 
 ### pt8: [Data Registry Linkage](https://github.com/hrrno/wp1/wiki/Functional-Overview#8-data-registry-linkage-protocols)
