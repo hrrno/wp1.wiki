@@ -1,11 +1,20 @@
 ## HRR & mMFR Integration
 
-### pt1: Registry Documentation
+### pt1: [Registry Documentation](https://github.com/hrrno/wp1/wiki/Functional-Overview#1-improved-data-quality-and-data-documentation-reports-for-niph-registries)
 
 Minor overlap (if mMFR will be generating variable documentation): 
-- HRR will have export capabilities to create, or assist in creating, variable documentation.
+- HRR will have export capabilities to create, or assist in creating, variable documentation
 
-### pt3: Metadata Publishing
+Minor contact:
+- Capture data quality attributes from MFRs utlevering database
+
+### pt2: [Code harmonization](https://github.com/hrrno/wp1/wiki/Functional-Overview#2-code-harmonization-icd6-10-and-registry)
+
+Strong overlap, but both projects will share directly in improvements in this (challenging), area.
+
+### pt3: [Metadata Publishing](https://github.com/hrrno/wp1/wiki/Functional-Overview#3-registry-metadata-available-to-researchers)
+
+HRR allows data producers to announce and publish new variables to the network.
 
 Introducing new variables to other registers through HRR will require committing the new variable content and announcing when the variable will be "live" for data operations.
 
@@ -14,11 +23,14 @@ New variables can be introduced to HRR by:
 - Document import (collaboration)
 - Directly in EUTRO (email, remote desktop)
 - Internal publishing web service
-  - an internal OWIN web service fulfilling the [VariableUpdate](https://github.com/hrrno/datamunger/blob/develop/HrrDataMunger/MetaData.fs#L109) specification ([Person](https://github.com/hrrno/datamunger/blob/develop/HrrDataMunger/Shared.fs#L11))
+  - an internal OWIN web service fulfilling the [VariableUpdate](https://github.com/hrrno/datamunger/blob/develop/HrrDataMunger/MetaData.fs#L109) specification ([Person](https://github.com/hrrno/datamunger/blob/develop/HrrDataMunger/Shared.fs#L11)), and a choice of feeding codework directly along with the variable, or a secondary publish operation
+
+Strong overlap with mMFR: variable generation and documentation routines.  The information required for metadata operations is defined by the [VariableUpdate](https://github.com/hrrno/datamunger/blob/develop/HrrDataMunger/MetaData.fs#L109), [Sensitivity](https://github.com/hrrno/datamunger/blob/develop/HrrDataMunger/MetaData.fs#L98) information is likely to be unique.
 
 
+### pt5: [Research File Ordering](https://github.com/hrrno/wp1/wiki/Functional-Overview#5-online-research-file-ordering-system)
 
-### pt5:
+HRR will provide facilities to order data files across multiple registers at the same time, with integrated sensitivity information.
 
 MFR website: HRR will have components to assist in ordering research files and specific variables.
 
@@ -29,16 +41,20 @@ Only relevant if mMFR is involved in utleveringsoppdrag:
 - Processing HRR notifications of incoming jobs.
 
 
-### pt7: Data Security
+### pt7: [Data Security](https://github.com/hrrno/wp1/wiki/Functional-Overview#7-data-security-protocols-for-niph-registries)
 
-Expansion of MFR's identity solution (in abstract form), to the rest of central registers. HRR mandates pure pseudonym identity transactions and establishment.
+HRR will ensure the expansion of MFR's identity solution (in abstract form), to the rest of central registers. HRRs data security mandates pure pseudonym identity transactions and establishment.  HRR data security also mandates party-to-party PGP encryption for data in transfer.  These facilities are handled by the register specific HRR installations, integrated with data delivery business functions.
+
+Overlap: strong, already accounted for in mMFRs base design.
 
 
+### pt8: [Data Registry Linkage](https://github.com/hrrno/wp1/wiki/Functional-Overview#8-data-registry-linkage-protocols)
 
-### pt8: Data Registry Linkage
+HRR will provide services, tools, and local identity stores to enable cross-register data operations (queries, linking, validation, 
 
-MFR's koblingstjeneste: strong overlap, but at different purposes.
-HRR will supply a store of cross-register identities to enable linking and cross-register validation, allowing linking without the use of "koblingsfiler" and with point-to-point, party specific, encryption.
+MFR's koblingstjeneste: strong overlap, but of services with different purposes.
+
+HRR will supply a store of cross-register identities to enable linking and cross-register validation, allowing linking without the use of "koblingsfiler" and with point-to-point, party specific, encryption.  It will also provide a 'sluse'/publishing service to move encrypted data files to secure data handling facilities.  Strong overlap, depending on mMFRs plans for kobling.
 
 
 
