@@ -1,37 +1,6 @@
-# HRR WP1 Functional Overview
+# HRR WP3 Functional Overlap
 
-**Table of Contents** 
-
-- [HRR WP1 Functional Overview](#hrrwp1functionaloverview)
-  - [Overview](#overview)
-  - [Target End User](#target-end-user)
-  - [Locations](#locations)
-  - [Deliverables](#deliverables)
-  
-
-## Overview
-
-| End user  | Goal  | Location | D# |
-| :------------ | :--------------- | :----- | ----:|
-| [NIPH Metadata Manager](#niph-metadata-manager) | Create variable & data quality documentation | [Metadata Management](#metadata-management) | [1](#1-improved-data-quality-and-data-documentation-reports-for-niph-registries) |
-| [External Metadata Manager](#external-metadata-manager) | Create variable & data quality documentation | ?, [Internal Integration](#internal-integration), [Service](#service) | [1](#1-improved-data-quality-and-data-documentation-reports-for-niph-registries) |
-| [Researcher](#researcher-without-data) | Read variable & data quality documentation | [Tech Info System](#technical-information-system), [Metadata Repository](#metadata-repository) | [1](#1-improved-data-quality-and-data-documentation-reports-for-niph-registries)  |
-| [EUTRO](#eutro) | Retrieve variable documentation | [Metadata Repository](#metadata-repository), [Tech Info System](#technical-information-system) | [1](#1-improved-data-quality-and-data-documentation-reports-for-niph-registries)  |
-| [Qualified Researcher](#qualified-researcher) | Access register metadata | [Metadata Repository](#metadata-repository), [EUTRO](#eutro-1), [Tech Info System](#technical-information-system) | [3](#3-registry-metadata-available-to-researchers)  |
-| [EUTRO](#eutro) | Access NIPH Metadata online | [Metadata Repository](#metadata-repository) | [3](#3-registry-metadata-available-to-researchers)  |
-| [NIPH Data Delivery](#niph-data-delivery) | Adhere to Data Security & Linkage protocols | [DIP](#dip)(?), [FHI Internal](#fhi-internal) | [7](#7-data-security-protocols-for-niph-registries), [8](#8-data-registry-linkage-protocols)  |
-| [External Data Delivery](#external-data-delivery) | Adhere to Data Security & Linkage protocols | ?, [Internal Integration](#internal-integration) | [7](#7-data-security-protocols-for-niph-registries), [8](#8-data-registry-linkage-protocols)  |
-| [NIPH Data Delivery](#niph-data-delivery) | Link register data | [FHI Internal](#fhi-internal), [Internal Integration](#internal-integration), [Service](#service) | [8](#8-data-registry-linkage-protocols) |
-| [External Data Delivery](#external-data-delivery) | Link register data | [FHI Internal](#fhi-internal), [Internal Integration](#internal-integration), [Service](#service) | [8](#8-data-registry-linkage-protocols)  |
-| [Researcher](#researcher) | Order research file online | [EUTRO](#eutro-1) (?), fhi.no, Registries, [Tech Info System](#technical-information-system) | [5](#5-online-research-file-ordering-system)  |
-| [NIPH Data Delivery](#niph-data-delivery) | Process online file order | [DIP](#dip)(?), [FHI Internal](#fhi-internal) | [5](#5-online-research-file-ordering-system), [10](#10-common-protocols-for-validation-studies)  |
-| [Researcher with Data](#researcher-with-data) | Analyze data remotely through secure connection | [TSD](#tsd), RAIRD, [Private Cloud](#private-cloud) | [4](#4-secure-remote-logon),  [5](#5-online-research-file-ordering-system)  |
-| [Researcher with Data](#researcher-with-data)  | Access harmonized coding systems | [Tech Info System](#technical-information-system), [Tools & Methodology Repository](#tools-and-methodology-repository) | [2](#2-code-harmonization-icd6-10-and-registry)  |
-| [Archive](#archive) (Norstore, NSD, [EUTRO](#eutro)) | Adhere to Data Security protocols | Input formats & Data | [7](#7-data-security-protocols-for-niph-registries)  |
-| [Clinician](#clinician) | Carry out validation study | [Service](#service) (?) | [10](#10-common-protocols-for-validation-studies)  |
-
-
-## Target End User
+## Security areas in WP1
 
 #### Researcher (Without Data)
 
@@ -78,100 +47,77 @@
 
 #### Clinician
 
-Validation study information security between secure zones (FHI) and insecure zones (random clinical installations).
-
+- Validation study information security between secure zones (FHI) and insecure zones (random clinical installations).
+- Environment security issues with partner institutes
+- End of life security issues with partner institutes
 
 ## Locations
 
 
 #### Metadata Management
 
-A system for the registration and curation of variable documentation and data quality.
-
-This system may come in whole or in part from the DIP project, from recent investments in comprable systems (SSB, for example), through custom built integrations into register systems.  Barring that, direct injestion of register documentation 
-
-#### Technical Information System
-
-A user friendly system for register researchers tying together resources from the HRR work packages.
+- Shared logon considerations for IKT cooperation in Norway
 
 
 #### Metadata repository
 
-An online repository holding structural, content, dataset, and variable metadata for the registers.  Avaiable for use by all partners and in multiple, complementary, formats.
+- Shared logon considerations on key IKT infrastructure for NSD projects in Norway
 
 #### Tools and methodology repository
 
-An online resource sharing point for specific tools and methodological knowledge sharing to improve the user experience of working with register data and foster the surrounding research community. 
+- Security implications of grassroots researcher development in:
+  - HPC clusters
+  - Hybrid clouds
+  - Private, small scale, clouds
 
 #### FHI Internal
 
-An internal-facing site/installation available to FHI employees.
+- Security implications of inter secure-zone messaging
+- Security considerations in 'hardening' electronic communications in the context of inter secure-zone communications
+- Security considerations of performance optimization in inter secure-zone communications
+- Security considerations around 'slusing' of communication messages
+- Security considerations in 'hardening' messages that are sent via sluse
 
 #### DIP
 
-Internal FHI project to address the needs of our data delivery operations.
+- Key management systems for data handlers, HSM and cloud integration
 
-#### Internal Integration
 
-An integration with pre-existing systems inside the users environment.  This may involve installation and maintenance of custom software, but should integrate well into pre-existing routines and not require "yet another" site for end users.
-
-#### Service
-
-A webservice, or services, available to technical installations throughout HRR.
-
-#### EUTRO
-
-[EUTRO](https://uit.no/om/enhet/artikkel?p_document_id=329938&p_dimension_id=88111&p_menu=155466) is a research project management system that accounts for security, data, and data management throughout the entire research lifecycle.
 
 #### TSD
 
-[Tjenester for Sensitiv Data](http://www.uio.no/tjenester/it/forskning/sensitiv/) provides computing capacity for sensitive data.
+- Security considerations in creating micro-services within TSD
 
 #### Private Cloud
 
-Cloud resources operated by the individual researcher either directly, or through a partner.
+- Security considerations in sensitive HPC environments with mutli-role workers
 
+#### Secure remote logon
 
-## Deliverables
+- Specification, detailed implementation guide, user documentation, and planning
 
-
-#### #1: Improved data quality and data documentation reports for NIPH registries
-
-Documentation to be created through the [Metadata Management](#metadata-management) system, documentation to be displayed through the [Technical Information System](#technical-information-system)
-
-#### #2: Code harmonization: ICD6-10 and registry
-
-An attempt at code harmonization, avaiable as a seperate service, or individual published work.
-The harmonization may become its own research project...
-
-#### #3: Registry metadata available to researchers
-
-Collected and generated metadata will be presented in the [Technical Information System](#technical-information-system), EUTRO, and directly available from the [Metadata Repository](#metadata-repository).
-
-#### #4: Secure remote logon
-
-Logon to a secure facility, through FIEDE.
 
 #### #5: Online research file ordering system
 
-Order access to files from multiple registries.  This service may be hosted on individual regitry sites, a common portal, the [Technical Information System](#technical-information-system), or perhaps integrated with EUTRO or another partner facility.
+- Security issues within the context of distributed decision making within the decision making process governing sensitive data disclosure
 
 #### #6: Online data analysis for researchers pilot
 
-Access to a secure computing resources and analysis tools.  Multiple research gateways could be relevant, tools and data from HRR should be available inside them.
+- Security implications of data transfer between TSD and HRR:IFF
+
 
 #### #7: Data security protocols for NIPH registries
 
-Protocols governing the data security for the NIPH registries on the HRR infrastructure.  Best-of-breed solutions require pure pseudonymized operations and consistent data operations.  Information security, PIPE, and our concession framework will cooperate to ensure provable data security. 
+- PIPE implementation review
+- PIPE application within the norwegian sector (security threshholds, considerations)
+- Pseudonym retrieval at scale over time in a security context
+- Key retrieval at scale over time
+- Distributed decision making implications on security
+- Security considerations with pseudonimized and "isolated" information strands in large scale cold storage to provide deep backup facilities to the healthregistries
+
 
 #### #8: Data registry linkage protocols
 
-Protocols governing the linking of registers.  The concession framework will allow access management across multiple geographic registers.  Pure psuedonymized registers with appropriately detailed metadata, under the PIPE framework, will provide a clear framework for secure asynchronous linking.
-
-#### #9: Expand data quality and data documentation to all central registries
-
-Expand the [Metadata Management](#metadata-management) system, or harvesting of data to the [Metadata Repository](#metadata-repository), so that all central registers can be represented in EUTRO and other repositories.
-
-#### #10: Common protocols for validation studies
-
-Protocols for sharing validation studies across medical quality registers.  Leveraging concession and linking framework, along with PIPE, should provide a simplified mechanism to initiate validation studies.
+- Establishing validation routines for identity removal 
+- Security routines to validate pre- and post transit data
+- Key degredation and storage solutions
