@@ -8,29 +8,28 @@ This wiki marshals resources, discussions, planning, and tools for the work pack
 
 ***
 
-Project details:
+### Project details:
 
 [Breakdown of the project by user, location, and goal](https://github.com/hrrno/wp1/wiki/Functional-Overview)
 
 [Preliminary timeline](https://github.com/hrrno/wp1/wiki/Preliminary-Delivery-Timeline)
 
+[Dependency Matrix](https://github.com/hrrno/hrr/blob/master/README.md)
+
 ***
 
 
-Useful links:
+### Useful links:
 
-[WP1 homepage](https://github.com/hrrno/wp1)
 
 [Important definitions and terms for the project](https://github.com/hrrno/wp1/wiki/Lexicon)
 
 [Provider model overview](https://github.com/hrrno/wp1/wiki/Provider-Model)
 
-[Preliminary timeline](https://github.com/hrrno/wp1/wiki/Preliminary-Delivery-Timeline)
-
 [Metadata repository](https://github.com/hrrno/metadata)
 
-[Primary development project](https://github.com/hrrno/datamunger)
 
+***
 
 
 File ordering demo website: <a href="http://healthreg.azurewebsites.net/" target="_blank">Beta development site</a>   (*testing and demo only*)
