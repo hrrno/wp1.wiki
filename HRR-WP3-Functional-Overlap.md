@@ -51,8 +51,6 @@
 - Environment security issues with partner institutes
 - End of life security issues with partner institutes
 
-## Locations
-
 
 #### Metadata Management
 
@@ -97,16 +95,16 @@
 - Specification, detailed implementation guide, user documentation, and planning
 
 
-#### #5: Online research file ordering system
+#### Online research file ordering system
 
 - Security issues within the context of distributed decision making within the decision making process governing sensitive data disclosure
 
-#### #6: Online data analysis for researchers pilot
+#### Online data analysis for researchers
 
 - Security implications of data transfer between TSD and HRR:IFF
 
 
-#### #7: Data security protocols for NIPH registries
+#### Data security protocols for NIPH registries
 
 - PIPE implementation review
 - PIPE application within the norwegian sector (security threshholds, considerations)
@@ -114,10 +112,12 @@
 - Key retrieval at scale over time
 - Distributed decision making implications on security
 - Security considerations with pseudonimized and "isolated" information strands in large scale cold storage to provide deep backup facilities to the healthregistries
+- Trust establishment algorithm review
 
 
-#### #8: Data registry linkage protocols
+#### Data registry linkage protocols
 
 - Establishing validation routines for identity removal 
 - Security routines to validate pre- and post transit data
 - Key degredation and storage solutions
+- 
