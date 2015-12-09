@@ -81,73 +81,37 @@ Health registry employee at NIPH responsible for generating, and curating regist
   - Retrieve historic information on variables
   
 
-#### External Metadata Manager
-
-Health registry employee responsible for generating, and curating registry metadata.  Should be able to:
-
-  - Create documentation on variables
-  - Register methodological metadata (coding practices, etc)
-  - Detail the 'data quality' of variables and the registry data collection 
-  - Add and remove variables
-  - Retrieve historic information on variables
   
-#### NIPH Data Delivery
+#### Data Delivery
 
-NPIH employee resopnsible for delivering data to researchers and other registers, able to:
-
-  - Approve/reject data access applications
-  - Approve/reject access to individual variables in an application
-  - Revoke access to variables due to new re-identification techniques
-  - Join data access registers without being exposed to identifying information
-  - Participate in cumulative linking without being exposed to indentifying information
-  - Join pseudonymized data sources to one another without being exposed to indentifying information
-
-
-#### External Data Delivery
-
-Health registry employee resopnsible for delivering data to researchers and other registers, able to:
-
-  - Approve/reject data access applications
-  - Approve/reject access to individual variables in an application
-  - Revoke access to variables due to new re-identification techniques
-  - Join data access registers without being exposed to identifying information
-  - Participate in cumulative linking without being exposed to indentifying information
-  - Join pseudonymized data sources to one another without being exposed to indentifying information
-  
+- Sensitivity and competitiveness issues of exposing data delivery operations to partners
+- Cryptography solutions for data transfer (forward secrecy and key management over time)
+- Cryptography solution for physical media transfer (snowballing)
+- Pseudonymization "tumbler" design
+- Pseudonym key design
+- Pseudonym tumbler GUID reuse guidelines
 
 #### EUTRO
 
-An HRR partner supporting large facets of the research process, they should be able to:
+- Remote access from secure zones
+- Consolidated sensitive data pools in tertiary systems (ie the line between efficiency and security within partner data stores)
 
-  - Access NIPH metadata online
-    - in a system friendly manner
-  - Access NIPH data quality documentation online
-  - Recieve updates to metadata in a 'frictionless' manner 
-  - Access anonymous HRR data
 
 
 #### Archive
 
-The long term storage solutions for exported data, needs to be able to:
-
-  - Execute data management plans in line with international standards
-  - Recieve pseudonymized data sets with accurate metadata
-    - authorship metadata
-    - dataset metadata
-    - variable documentation 
-  - Support post-facto operations to protect privacy in a long-term preservation context
-    - Deletion, redaction, unpublishing, and re-anonymization 
-    - Share long-term identity preservation with publishers to support digital permenence and strict privacy concerns
+- Re-initializing Docker Containers after long periods in secure environments
+  - Recreating research vs releasing old viruses
+- Stack infiltration detection: open source code in secure environments, monitoring, detecting, correcting
+- Ensuring official data sets are not tampered with
+  - Information: row, column, and table checksums
+  - Database: columns not renamed, data not exported
+    - (Enforce Postgres standards through IFF?)
 
 
 #### Clinician
 
-A doctor with direct patient contact involved in research, should be able to:
-
-  - Participate in a validation study 
-    - based on common protocols
-    - using both central registries and the medical quality registries
-    
+Validation study information security between secure zones (FHI) and insecure zones (random clinical installations).
 
 
 ## Locations
