@@ -119,5 +119,4 @@
 
 - Establishing validation routines for identity removal 
 - Security routines to validate pre- and post transit data
-- Key degredation and storage solutions
-- 
+- Key degradation and storage solutions
