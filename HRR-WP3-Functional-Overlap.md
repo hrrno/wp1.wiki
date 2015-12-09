@@ -35,51 +35,18 @@
 
 #### Researcher (Without Data)
 
-Any researcher, affiliated or not, will be able to:
+- Encryption mechanisms for incoming data from insecure sources (snoball service)
 
-  - Access and read registry metadata online
-  - Access and read data quality reports online (HTML & PDF), with reports detailing:
-    - the incidence/frequency of variables to improve their utility
-    - change over time of variable usage
-    - changes in coding routines and other methodologies related to the data
+#### Qualified Researcher 
 
-
-#### Qualified Researcher
-
-A researcher with approval from the appropriate authorities (ethical committees, Datatilsynet, REK, NSD, osv), to handle personally identifiable data.
-
-  - Order access to research files online
-    - from multiple registries
-  - Track the status of their data application
-
-
-#### Researcher With Data
-
-After recieving data via HRR infrastructure, a researcher with data will be able to:
-
-  - Securely log on to a remote site with access to the data
-    - in TSD, RAIRD, Tromsø (?), or private cloud
-  - Review local copies of the data management plan, metadata documentation, and other related information delivered alongside the dataset
-  - Analyze that data online using tooling available in their project area
-    - using research portals (ie Galaxy)
-    - using tools shared through tooling repository and from third-part vendors (R, SAS, SPSS, etc)
-    - with methodology suport from the methodology repository
-  - Be notified of forth-coming data management responsibilities (handling the 'utløpsdato', anonymization, etc)
-  - Carry out data management responsibilities (deleting data sets, hiding them, locking their folders, etc)
-  - Archive their data set for reproduction and verification
-    - with individual identifiers stripped and/or 'managed' for long-term storage
-
-
-#### NIPH Metadata Manager
-
-Health registry employee at NIPH responsible for generating, and curating registry metadata. Should be able to:
-
-  - Create documentation on variables
-  - Register methodological metadata (coding practices, etc)
-  - Detail the 'data quality' of variables and the registry data collection 
-  - Add and remove variables
-  - Retrieve historic information on variables
-  
+- Preventing illicit data exports in unmonitored environments
+- Secure login solution for international researchers (compatible with TSD?)
+- Ensuring data recreatability
+- Security implications of post-facto controll operations
+- Security issues from user supplied tooling
+- Security within the context of research gateway development environments (ie how serious an attack vector are the open source projects?)
+- Secure data removal from media (snoball), and validation of data deletion in less secure environments
+- Security implications of research lifecycle management within HPC environments as they translate to OAIS model systems
 
   
 #### Data Delivery
