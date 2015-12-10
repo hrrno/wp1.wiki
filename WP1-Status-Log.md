@@ -14,6 +14,8 @@ Konkretisert samarbeidsbildet med WP4 - kjempesuksess!
 [RegistryResearch](https://github.com/hrrno/wp1/wiki/Registry-Research) søknad sparket i gang, tilhørende IP sikret og klargjort, med et utkast til media plan.  
 __Kritisk__ suksess faktor for HRR at alle er med! _Lanserer rundt jul, må avklare grafisk produksjon_
 
+Basis infrastruktur på plass for WP1 - epost, dokumenter, osv
+
 
 #### PROSJEKT OVERSIKT
 
@@ -70,7 +72,7 @@ __Kritisk__ suksess faktor for HRR at alle er med! _Lanserer rundt jul, må avkl
 </div>
 </div>
 
-BESLUTNINGSPUNKT & OPPFØLGING
+#### BESLUTNINGSPUNKT & OPPFØLGING
 
 - Viderearbeid på [RegistryResearch](https://github.com/hrrno/wp1/wiki/Registry-Research)
   - Sikre at søknaden går gjennom (engasjement) - felles "må ha", globale gevinstskaping
@@ -86,36 +88,105 @@ BESLUTNINGSPUNKT & OPPFØLGING
 - Langsiktig (intern i SIITSB foreløpig): regnskap struktur og forhold for HRR:IFF, kjøp og omsetning
 
 
-RISIKOBILDET
-
-SAK ASSIGNED TO DATE 
-
-- <span style="color: darkgreen">__Bol__ding ding</span>
+#### RISIKOBILDET
 
 
+- <span style="color:green">__Bol__ding ding</span>
 
-UTRULLING
 
-HVA SKULLE SKJE HVA HAR SKJEDDE HVA SKAL SKJE DATO 
+#### AVVIK FRA PLAN
 
-AVVIK FRA PLAN
+Sykdom av kjernepersonell skapte ca en ukes avvik fra utviklingsplanen - demovarer ble nedprioritert.
 
-ANSVARLIG PÅVIRKNING TILTAK RAPPORTERT? RAPPORTERT AV 
+#### KONTAKTLOGG
 
-KONTAKTLOGG
+04.12 - Møte med UiT: Enighet på arbeidsform, enorm ryddiggjøring av det underliggende, forenklet samarbeid, mye forbedret synergi potensial
+06.12 - SIITSO og SIITSB: Registry Research sparket i gang, IT avdelingen har sikret at søknaden holdes levende i noen uker til
 
-KONTAKT MED RESULTAT DATE 
 
-KONKLUSJONER
+#### KONKLUSJONER
 
-[Need another table row? Just hover your mouse pointer outside the left edge of the table and then click the plus sign 
+Vi må finne beste veien fram med RegistryResearch for felles gode.
+WP4 og HRR Ledelse har satt oss på en mye tryggere gate.
+Nå er tiden å skape litt tårn :laughing: 
 
-that appears between rows.]
+.
 
+.
+
+.
+
+.
 
 
 ----
+----
 
+
+
+
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+
+'
+
+'
+
+'
+
+'
+'
+'
+
+'
+'
+
+
+'
+'
+
+'
+'
+'
+
+'
+'
+'
+'
+'
+'
+
+''
+
+''
+'
+'
+'
+'
+
+''
+
+'
+'
+
+'
+
+'
+'
+'
+'
+'
+'
+'
+'
 
 
 
@@ -162,4 +233,3 @@ KONKLUSJONER
 [Need another table row? Just hover your mouse pointer outside the left edge of the table and then click the plus sign 
 
 that appears between rows.]
-
