@@ -11,12 +11,11 @@ Sykdom slå ut over halvparten sprinten :mask:  :tired_face: :persevere: på bek
 
 Konkretisert samarbeidsbildet med WP4 - kjempesuksess!
 
-[RegistryResearch](https://github.com/hrrno/wp1/wiki/Registry-Research) søknad sparket i gang, tilhørende IP sikret og klargjort, med et utkast til media plan.  __Kritisk__ suksess faktor for HRR at alle er med! _Lanserer rundt jul, må avklare grafisk produksjon_
+[RegistryResearch](https://github.com/hrrno/wp1/wiki/Registry-Research) søknad sparket i gang, tilhørende IP sikret og klargjort, med et utkast til media plan.  
+__Kritisk__ suksess faktor for HRR at alle er med! _Lanserer rundt jul, må avklare grafisk produksjon_
 
 
 #### PROSJEKT OVERSIKT
-
-OPPGAVE STATUS NOTATER 
 
 <div cn="l.R.issuesInHtml" id="id_l.R.issuesInHtml">
 <dl>
@@ -73,11 +72,27 @@ OPPGAVE STATUS NOTATER
 
 BESLUTNINGSPUNKT & OPPFØLGING
 
-PUNKT SPENT % OF TOTAL ON TRACK? NOTES 
+- Viderearbeid på [RegistryResearch](https://github.com/hrrno/wp1/wiki/Registry-Research)
+  - Sikre at søknaden går gjennom (engasjement) - felles "må ha", globale gevinstskaping
+  - Markedsføring (intern, ekstern)
+    - Forskere som brenner for våre saker - bøtteviss!
+    - 25-30 folk i nærheten til våre saker som kan stemme på kommando
+  - Grafisk produksjon, media partnere, kommunikasjonspakker osv
+
+- Tvers arbeidspakke sammenhengende profilering trenger to domener (en fra FHI, en som tilknyttes helsedir)
+
+- Utstyr og innkjøp
+
+- Langsiktig (intern i SIITSB foreløpig): regnskap struktur og forhold for HRR:IFF, kjøp og omsetning
+
 
 RISIKOBILDET
 
 SAK ASSIGNED TO DATE 
+
+- <span style="color: darkgreen">__Bol__ding ding</span>
+
+
 
 UTRULLING
 
