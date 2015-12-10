@@ -20,8 +20,7 @@ This wiki marshals resources, discussions, planning, and tools for the work pack
 
 ### Project [issue](http://fhi.myjetbrains.com/youtrack/rest/agile) status
 
-<iframe width="560" height="315" src="http://fhi.myjetbrains.com/youtrack/reports/issueDistribution/97-2?print=true" frameborder="0" height="180" width="460"  ></iframe>
-
+<iframe src="http://fhi.myjetbrains.com/youtrack/reports/issueDistribution/97-2" width="640" height="480" style="display:block; margin: 0 auto;">&nbsp;</iframe>
 
 
 ***
@@ -40,4 +39,3 @@ This wiki marshals resources, discussions, planning, and tools for the work pack
 
 
 File ordering demo website: <a href="http://healthreg.azurewebsites.net/" target="_blank">Beta development site</a>   (*testing and demo only*)
-
