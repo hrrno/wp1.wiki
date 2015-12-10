@@ -9,8 +9,9 @@ Sykdom slå ut over halvparten sprinten :mask:  :tired_face: :persevere: på bek
 
 Konkretisert samarbeidsbildet med WP4 - kjempesuksess!
 
-[RegistryResearch](https://github.com/hrrno/wp1/wiki/Registry-Research) søknad sparket i gang, tilhørende IP sikret og klargjort, med et utkast til media plan.  
-__Kritisk__ suksess faktor for HRR at alle er med! _Lanserer rundt jul, må avklare grafisk produksjon_
+[RegistryResearch](https://github.com/hrrno/wp1/wiki/Registry-Research) søknad sparket i gang, relaterte navn sikret, og et utkast til mediaplan skissert.
+  
+__Kritisk__ suksess faktor for HRR at alle er med på RegistryResearch! _Lanserer rundt jul, må avklare grafisk produksjon_
 
 Basis infrastruktur på plass for WP1 - epost, dokumenter, osv
 
