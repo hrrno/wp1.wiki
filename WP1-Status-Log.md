@@ -3,23 +3,73 @@
 
 ----
 
-#### Status rapport 10.12.2015
+### Status rapport 10.12.2015
 
-##### SAMMENDRAG
-
-
-STATUS SAMMENDRAG
+#### SAMMENDRAG
 
 Sykdom slå ut over halvparten sprinten :mask:  :tired_face: :persevere: på bekostning av metadata import/redigering demo.
 
 Konkretisert samarbeidsbildet med WP4 - kjempesuksess!
 
-[RegistryResearch](https://github.com/hrrno/wp1/wiki/Registry-Research) søknad sparket i gang, tilhørende IP sikret og klargjort, med et utkast til media plan.  Kritisk suksess faktor for HRR, ubegrenset potensial! _Lanserer rundt jul, må avklare grafisk produksjon_
+[RegistryResearch](https://github.com/hrrno/wp1/wiki/Registry-Research) søknad sparket i gang, tilhørende IP sikret og klargjort, med et utkast til media plan.  __Kritisk__ suksess faktor for HRR at alle er med! _Lanserer rundt jul, må avklare grafisk produksjon_
 
 
-PROSJEKT OVERSIKT
+#### PROSJEKT OVERSIKT
 
 OPPGAVE STATUS NOTATER 
+
+<div cn="l.R.issuesInHtml" id="id_l.R.issuesInHtml">
+<dl>
+<dt class="rn-type">Feil</dt>
+<dd class="rn-list-item">    <a class="rn-id" href="/youtrack/issue/hrr-169">hrr-169</a>
+    <span class="rn-sum">— Broken link on project funding PDFs...</span>
+</dd>
+<dt class="rn-type">Ønske</dt>
+<dd class="rn-list-item">    <a class="rn-id" href="/youtrack/issue/hrr-131">hrr-131</a>
+    <span class="rn-sum">— Expand metadata framework to handle coding</span>
+</dd>
+<dd class="rn-list-item">    <a class="rn-id" href="/youtrack/issue/hrr-158">hrr-158</a>
+    <span class="rn-sum">— Setup email and document hosting</span>
+</dd>
+<dd class="rn-list-item">    <a class="rn-id" href="/youtrack/issue/hrr-159">hrr-159</a>
+    <span class="rn-sum">— Setup Registry Research stack exchange</span>
+</dd>
+<dd class="rn-list-item">    <a class="rn-id" href="/youtrack/issue/hrr-160">hrr-160</a>
+    <span class="rn-sum">— Establish hrr, iff, and registry research domains</span>
+</dd>
+<dd class="rn-list-item">    <a class="rn-id" href="/youtrack/issue/hrr-161">hrr-161</a>
+    <span class="rn-sum">— Setup analytics on high profile domains</span>
+</dd>
+<dd class="rn-list-item">    <a class="rn-id" href="/youtrack/issue/hrr-162">hrr-162</a>
+    <span class="rn-sum">— Setup email for individual high profile domains</span>
+</dd>
+<dd class="rn-list-item">    <a class="rn-id" href="/youtrack/issue/hrr-163">hrr-163</a>
+    <span class="rn-sum">— Announce cooperation with WP4</span>
+</dd>
+<dd class="rn-list-item">    <a class="rn-id" href="/youtrack/issue/hrr-164">hrr-164</a>
+    <span class="rn-sum">— Communicate website status, etc</span>
+</dd>
+<dd class="rn-list-item">    <a class="rn-id" href="/youtrack/issue/hrr-167">hrr-167</a>
+    <span class="rn-sum">— Soft launch healthregs.forresearch</span>
+</dd>
+<dd class="rn-list-item">    <a class="rn-id" href="/youtrack/issue/hrr-168">hrr-168</a>
+    <span class="rn-sum">— RegisterResearch social media</span>
+</dd>
+<dd class="rn-list-item">    <a class="rn-id" href="/youtrack/issue/hrr-170">hrr-170</a>
+    <span class="rn-sum">— NFR project overview of HRR</span>
+</dd>
+<dd class="rn-list-item">    <a class="rn-id" href="/youtrack/issue/hrr-171">hrr-171</a>
+    <span class="rn-sum">— FHI overview of HRR</span>
+</dd>
+<dd class="rn-list-item">    <a class="rn-id" href="/youtrack/issue/hrr-172">hrr-172</a>
+    <span class="rn-sum">— Facebook accounts</span>
+</dd>
+<dd class="rn-list-item">    <a class="rn-id" href="/youtrack/issue/hrr-174">hrr-174</a>
+    <span class="rn-sum">— Registry Research</span>
+</dd>
+</dl>
+</div>
+</div>
 
 BESLUTNINGSPUNKT & OPPFØLGING
 
