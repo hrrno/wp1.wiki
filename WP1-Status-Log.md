@@ -1,8 +1,6 @@
 ## A running list of status reports
 
 
-----
-
 ### Status rapport 10.12.2015
 
 #### SAMMENDRAG
@@ -90,25 +88,50 @@ Basis infrastruktur på plass for WP1 - epost, dokumenter, osv
 
 #### RISIKOBILDET
 
+##### Økt
 
-- <span style="color:green">__Bol__ding ding</span>
+- __Medium/stor:__ Konkurrende prosjekt(er) går fort på bekostning av WP1 sine online aktiviteter, åpner døren for mye diskusjon og sammenligninger
+  - Vi tar alerede nå stegene for å komme ut i forveie
+  - Registry Research sitt lykke vil gi oss en styrende rolle 
+
+-  __Medium:__ Kommunikasjonsbildet for prosjektet må ta form
+  - Kringkasting fra fhi.no, uib.no, npr.no, uit.no, og tilhørende sosial media kanaler må klargjøres
+  - Media synergier og kontakt nettverker må kartlegges og tilgjengeliggjøres fra de enklete
+  - Produksjonskanaler av "mellom liggende" arbeid ift kommunikasjon, web, og det grafisk må etableres syneliggjøres
+  - Savner prosjektmaler, kommunikasjonsplan, markedsoversikt, tilknytted profilerings muligheter, og kommunikasjonssynergier med tilknyttede institutter
+
+
+##### Minket
+
+- __Stor:__ WP1:WP4 samarbeid skissert til felles fordel
+  - mer moden leverandør
+  - klar tilhørighet
+  - teknisk 'stilase' sparer alle for tid - brukerne begynner nærmere "M" enn "A"
+
+- __Stor:__ Sikret nødvendig domenenavn og sosial media kontoer osv for å gjennomføre prosjketet
+
+- __Stor, HRR:IFF:__ Isolering fra ustabilt innfrastruktur via innkjøp vil gjør mye for utviklingen
 
 
 #### AVVIK FRA PLAN
 
-Sykdom av kjernepersonell skapte ca en ukes avvik fra utviklingsplanen - demovarer ble nedprioritert.
+Sykdom av kjernepersonell skapte ca en ukes avvik fra utviklingsplanen - demovarer ble nedprioritert
 
 #### KONTAKTLOGG
 
 04.12 - Møte med UiT: Enighet på arbeidsform, enorm ryddiggjøring av det underliggende, forenklet samarbeid, mye forbedret synergi potensial
+
 06.12 - SIITSO og SIITSB: Registry Research sparket i gang, IT avdelingen har sikret at søknaden holdes levende i noen uker til
 
 
 #### KONKLUSJONER
 
 Vi må finne beste veien fram med RegistryResearch for felles gode.
+
 WP4 og HRR Ledelse har satt oss på en mye tryggere gate.
-Nå er tiden å skape litt tårn :laughing: 
+
+Nå er tiden å skape litt tårn ut i verden :laughing: 
+
 
 .
 
