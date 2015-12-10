@@ -25,7 +25,7 @@ Basis infrastruktur på plass for WP1 - epost, dokumenter, osv
     <span class="rn-sum">— Broken link on project funding PDFs...</span>
 </dd>
 <dt class="rn-type">Ønske</dt>
-<dd class="rn-list-item">    <a class="rn-id" href="http://fhi.myjetbrains.comrack/issue/hrr-131">hrr-131</a>
+<dd class="rn-list-item">    <a class="rn-id" href="http://fhi.myjetbrains.com/youtrack/issue/hrr-131">hrr-131</a>
     <span class="rn-sum">— Expand metadata framework to handle coding</span>
 </dd>
 <dd class="rn-list-item">    <a class="rn-id" href="http://fhi.myjetbrains.com/youtrack/issue/hrr-158">hrr-158</a>
