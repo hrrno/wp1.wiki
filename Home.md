@@ -18,6 +18,13 @@ This wiki marshals resources, discussions, planning, and tools for the work pack
 
 ***
 
+### Project issue status
+
+<iframe width="560" height="315" src="http://fhi.myjetbrains.com/youtrack/dashboard?addwidget=%7B%22directive%22%3A%22widget-youtrack-report%22%2C%22config%22%3A%7B%22showServiceSelector%22%3Afalse%2C%22service%22%3A%7B%7D%2C%22report%22%3A%7B%22id%22%3A%2297-2%22%2C%22name%22%3A%22Open%20task%20overview%22%2C%22type%22%3A%22issueDistribution%22%2C%22own%22%3Atrue%2C%22owner%22%3A%22Aaron%22%2C%22pinned%22%3Atrue%7D%7D%7D" frameborder="0" height="180" width="460"  ></iframe>
+
+
+
+***
 
 ### Useful links:
 
@@ -33,5 +40,4 @@ This wiki marshals resources, discussions, planning, and tools for the work pack
 
 
 File ordering demo website: <a href="http://healthreg.azurewebsites.net/" target="_blank">Beta development site</a>   (*testing and demo only*)
-
 
