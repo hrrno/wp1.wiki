@@ -104,9 +104,9 @@ Basis infrastruktur på plass for WP1 - epost, dokumenter, osv
 ##### Minket
 
 - __Stor:__ WP1:WP4 samarbeid skissert til felles fordel
-  - mer moden leverandør
-  - klar tilhørighet
-  - teknisk 'stilase' sparer alle for tid - brukerne begynner nærmere "M" enn "A"
+  - mye mer moden leverandør per 01.01.2016
+  - klar tilhørighet, strømlinjet kommunikasjon, hyper-effektiv integrasjoner
+  - teknisk 'stilase' sparer alle for tid - fagavdelingene skal begynne nærmere "M" enn "A"
 
 - __Stor:__ Sikret nødvendig domenenavn og sosial media kontoer osv for å gjennomføre prosjketet
 
@@ -130,5 +130,9 @@ Vi må finne beste veien fram med RegistryResearch for felles gode.
 
 WP4 og HRR Ledelse har satt oss på en mye tryggere gate.
 
+Innkjøp, domeneskaffelse, og mediaklargjøring er neste stegene.
+
 Nå er tiden å skape litt tårn ut i verden :laughing: 
+
+
 
