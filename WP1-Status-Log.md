@@ -71,20 +71,6 @@ Basis infrastruktur på plass for WP1 - epost, dokumenter, osv
 </div>
 </div>
 
-#### BESLUTNINGSPUNKT & OPPFØLGING
-
-- Viderearbeid på [RegistryResearch](https://github.com/hrrno/wp1/wiki/Registry-Research)
-  - Sikre at søknaden går gjennom (engasjement) - felles "må ha", globale gevinstskaping
-  - Markedsføring (intern, ekstern)
-    - Forskere som brenner for våre saker - bøtteviss!
-    - 25-30 folk i nærheten til våre saker som kan stemme på kommando
-  - Grafisk produksjon, media partnere, kommunikasjonspakker osv
-
-- Tvers arbeidspakke sammenhengende profilering trenger to domener (en fra FHI, en som tilknyttes helsedir)
-
-- Utstyr og innkjøp
-
-- Langsiktig (intern i SIITSB foreløpig): regnskap struktur og forhold for HRR:IFF, kjøp og omsetning
 
 
 #### RISIKOBILDET
@@ -123,6 +109,23 @@ Sykdom av kjernepersonell skapte ca en ukes avvik fra utviklingsplanen - demovar
 04.12 - Møte med UiT: Enighet på arbeidsform, enorm ryddiggjøring av det underliggende, forenklet samarbeid, mye forbedret synergi potensial
 
 06.12 - SIITSO og SIITSB: Registry Research sparket i gang, IT avdelingen har sikret at søknaden holdes levende i noen uker til
+
+
+#### BESLUTNINGSPUNKT & OPPFØLGING
+
+- Viderearbeid på [RegistryResearch](https://github.com/hrrno/wp1/wiki/Registry-Research)
+  - Sikre at søknaden går gjennom (engasjement) - felles "må ha", globale gevinstskaping
+  - Markedsføring (intern, ekstern)
+    - Forskere som brenner for våre saker - bøtteviss!
+    - 25-30 folk i nærheten til våre saker som kan stemme på kommando
+  - Grafisk produksjon, media partnere, kommunikasjonspakker osv
+
+- Tvers arbeidspakke sammenhengende profilering trenger to domener (en fra FHI, en som tilknyttes helsedir)
+
+- Utstyr og innkjøp
+
+- Langsiktig (intern i SIITSB foreløpig): regnskap struktur og forhold for HRR:IFF, kjøp og omsetning
+
 
 
 #### KONKLUSJONER
