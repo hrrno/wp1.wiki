@@ -39,25 +39,27 @@ Documentation to be created through the [Metadata Management](#metadata-manageme
 
 - D3, D5, D6, D7
 
+##### on HRR
+
+- WP4: communication bridge
+- WP4: import format
+- WP4: variable format
+- WP8: variable format
 
 ##### from HRR
 
 - WP4: quality data
 - WP4: documentation
 - WP8: documentation
-##### from HRR
 
-- WP4: quality data
-- WP4: documentation
-- WP8: documentation
+##### from mMFR
 
-
-
+- 
 
 #### Plans, Deadlines, Responsibilities
 
 
-
+Responsibility
 
 
 
