@@ -99,7 +99,7 @@ Documentation to be created through the [Metadata Management](#metadata-manageme
 
 #### Plans, Responsibilities, Deadlines
 
-**Status: **
+**Status:**
 
 - Collaborating with mMFR on documentation editing, storage, and retrieval
 - Will investigate synergies with DIP (fall 2015)
@@ -210,7 +210,7 @@ Completion of this deliverable likely involves a longer technical process to har
 
 #### Plans, Responsibilities, Deadlines
 
-**Status: **
+**Status:**
 
 - Carried out analysis of possibilities and market-based solutions
 - Have found historical copies of the ICD coding systems
@@ -342,7 +342,7 @@ Collected and generated metadata will be presented in the [Technical Information
 
 #### Plans, Responsibilities, Deadlines
 
-**Status: **
+**Status:**
 
 - Collaborating with mMFR on documentation editing, storage, and retrieval
 - Will investigate synergies with DIP (fall 2015)
