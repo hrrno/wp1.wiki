@@ -43,6 +43,7 @@ Documentation to be created through the [Metadata Management](#metadata-manageme
 - Datatilsynet
 - BI solution (possibly...)
 - Sharepoint (likely)
+- Kunnskapssenteret
 
 
 
@@ -257,6 +258,7 @@ Collected and generated metadata will be presented in the [Technical Information
   - Coding
   - Researcher portal
   - Registry research portal
+- EUTRO.no
 - Metadata repository
 - Document repository
 - Integration with: EUTRO
@@ -285,6 +287,18 @@ Collected and generated metadata will be presented in the [Technical Information
 - Data Administrators
 - Data analyse 
 - Qualified researchers
+- Kunnskapssenteret
+
+##### Eksterne
+
+- Researchers and research institutions
+- Interested parties (clinics, etc)
+- NFR: Norstore
+- NFR: Crispin
+- NFR: TSD
+- NPR: Volven
+- UiB: Multiple metadata projects
+
 
 
 #### Dependencies
@@ -298,29 +312,23 @@ Collected and generated metadata will be presented in the [Technical Information
 - WP1 Documentation service 
 - WP1 Actor framework
 - Cross-zone communication infrastructure
-- Lab equipment [practical display and management, not functional]
+- Lab equipment [_practical display and management, not functional_]
 
 
 ##### on WP1
 
-- D3, D5, D6, D7
+- D5, D6, D7
 
-##### on HRR
-
-- WP4: import format
-- WP4: variable format
-- WP8: variable format
-- Data quality requirements 
 
 ##### on FHI
 
-- Data analysis reports
-- Data analysis report format
-- Documentation "Translation"
-- Variable content production
-- Access to variable documentation
+- Formal agreement on Metadata formats from fag
+  - Economics and time have pushed us onto an approved "alternative approach" 
 - Infrastructure approval & collaboration
 - AppDev approval
+- BI platform (possibly)
+- MasterData solution (possibly)
+- Kunnskapsenteret (possibly)
 
 
 ##### from HRR
@@ -328,48 +336,43 @@ Collected and generated metadata will be presented in the [Technical Information
 - WP4: communication bridge
 - WP4: register access
 - WP4: quality data
-- WP4: documentation
-- WP8: documentation
-
-##### from mMFR
-
-- Register access
-- Metadata format
-- Local webservice for publishing
-  - Cross-zone communication infrastructure
-  - Technical information systems
+- WP4: structural metadata
+- WP8: structural metadata
 
 
 #### Plans, Responsibilities, Deadlines
 
 **Status:**
 
-- Collaborating with mMFR on documentation editing, storage, and retrieval
-- Will investigate synergies with DIP (fall 2015)
-- Document processing strategies (via templates or controls), and online editing will be favored
-- Coordinated metadata format with EUTRO, mMFR, NPR
-- Delivered a metadata backend to fulfill communication between WP1 and WP4
-- Built a WP1 -> WP4 integration for metadata
-- Have designed a WP4 -> WP1 integration for two-way communication with EUTRO
-- Mapped functional demands of web properties
-- Mapped deployment demands of web properties
-- Demo of registry access platform
-- Demo of basic variable site
-- Demo of back-end management
-- Landed a cross-zone communication infrastructure for mMFR -> WP1 communication
-- Created a document based documentation harvester, eliminating the need for costly "hydration" of EUTRO
+- Metadata format DSL constructed to minimize application development time
+* International standards for metadata publishing identified and conditionally approved:
+  * Metadata (core): Dublin Core ([ISO 15836](http://www.iso.org/iso/catalogue_detail.htm?csnumber=52142)), [Data Documentation Initiative (DDI-3.1, DDI-L & DDI-C)](http://www.ddialliance.org/)
+  * Metadata (supplementary): [Norstore Metadata format](https://agora.uninett.no/documents/375288/1356920/Norstore+metadata+schema.pdf), [Generic Statistical Information Model (GSIM)](http://www1.unece.org/stat/platform/display/gsim/Generic+Statistical+Information+Model), Health Informatics Clinical Metadata (ISO 13119) if applicable
+  * Repository (core): Metadata Registry Standard ('MDR', [ISO 11179](http://en.wikipedia.org/wiki/ISO/IEC_11179))
+  * Open Data: EU backed, DCAT based [Data Catalog Interoperability](http://spec.dataportals.org/) 
+  * Repository/Catalog Interoperability (supplementary): Directory Interchange Format ('DIF' [ISO 19115](http://www.iso.org/iso/iso_catalogue/catalogue_tc/catalogue_detail.htm?csnumber=53798)), [OAI-PMH](http://www.openarchives.org/OAI/openarchivesprotocol.html), and _possibly_ [METS](http://www.loc.gov/standards/mets/METSPrimerRevised.pdf) and/or [PREMIS](http://www.loc.gov/standards/premis/)
+* [Norstore](https://www.norstore.no/services/archive) 's metadata format applied to the MFRs definition
+* Structural information used to generate [baseline creation scripts](https://github.com/hrrno/metadata/tree/master/registries/mfr/data/structure)
+- Basic repository published
+- Structural scripts deployed
+- Generated Norways first artificial register research database
+* MetaData repository: https://github.com/hrrno/metadata
+* Self-deploying framework demo: [install-metadata-webserver.fsx](https://github.com/hrrno/datamunger/blob/develop/Munger/Scripts/install-metadata-webserver.fsx)
+- Published an online metadata backend
+  - Integrated into EUTRO to provide lightweight tools to FHI and NPR employees
+- Integrated MFR, DÅR, and NPRs data models into a cohesive solution
+- Applied multi-model metadata collection to our metadata-backend
+  - Integrated into the overall HRR design to relieve EUTRO of harmonization demands
+
 
 **Plans:**
 
-- Submission for approval with infrastructure of cross-zone communication platform & related DevOps
-- Deployment of a local service in secure zone
-- Merging registry access platform with communication platform
-- Integration with mMFR
-- Deployment of basic web properties for iterative development and SEO
-- Lightweight toolset for data editing through metadata backend
-- Interactive editing of documentation live on technical information systems
-- Integration of variable documentation with a per-field Q&A thread on RegistryResearch
-- Two way communication with EUTRO
+- Deployment of lightweight tools for editing and updating
+- Integration into much of the tooling
+- Format validation
+- Comprehensive script creation after total import of FHI & NPR metadata
+- Generation and sharing of a national pre-integrated research database
+
 
 
 **Responsibility:**
