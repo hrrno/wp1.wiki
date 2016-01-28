@@ -513,7 +513,166 @@ Lead times around integration may be quite large, early action on that front wou
 
 ### #5: Online research file ordering system
 
-Order access to files from multiple registries.  This service may be hosted on individual registry sites, a common portal, the [Technical Information System](#technical-information-system), or perhaps integrated with EUTRO or another partner facility.
+User-friendly access to ordering files from multiple registries, request management, status updates, data delivery, and backend support. This service will be hosted on individual registry sites as well as a common portal, and perhaps within EUTROs web displays.
+
+
+
+#### Delivery content
+
+
+- Integration with: 
+  - Researcher portal
+  - Registry portals
+  - Analysis portal
+- Technical information systems: 
+  - Shared registry portal
+  - Data ordering component(s)
+- Secure zone data handling infrastructure
+- Pseudonymization & identity framework
+- Network Operations Control
+- Data transmission framework
+
+
+#### Interfaces
+
+##### WP1
+
+- G3
+- D1, D2 (mild), D3, D4, D6, D7, D8, D9
+
+
+##### HRR
+
+- WP4 (possibly: as a data subscriber)
+- WP4 (possibly: as an integrated component)
+- WP8 (possibly: as an integrated component)
+
+##### FHI
+
+
+- Health registry sites
+- Infrastructure
+- AppDev
+- Fag
+- Data Administrators
+- Data utlevering
+- Data analyse
+
+##### External
+
+- NPR: registries
+- NPR: fag
+- NPR: infrastructure
+- Datatilsynet
+- REK (possibly)
+
+#### Dependencies
+
+
+##### Technical
+
+- Cross-platform database access (Oracle, SqlServer, Postgres)
+- WP1 Documentation service
+- WP1 Actor framework
+- Cross-zone communication infrastructure
+- Lab equipment
+- Secure zone data handling infrastructure
+- ProviderModel infrastructure validation
+
+
+##### on WP1
+
+- D1, D3, D6, D7
+
+
+##### on FHI
+
+- Design cooperation 
+- Rollout cooperation
+- 
+
+Data transmission
+- Data analysis reports
+- Data analysis report format
+- Documentation "Translation"
+- Variable content production
+- Access to variable documentation
+- Infrastructure approval & collaboration
+- AppDev approval
+
+
+##### from HRR
+
+- WP4: communication bridge
+- WP4: register access
+- WP4: quality data
+- WP4: documentation
+- WP8: documentation
+
+##### from mMFR
+
+- Register access
+- Metadata format
+- Local webservice for publishing
+  - Cross-zone communication infrastructure
+  - Technical information systems
+
+
+#### Plans, Responsibilities, Deadlines
+
+**Status:**
+
+- Collaborating with mMFR on documentation editing, storage, and retrieval
+- Will investigate synergies with DIP (fall 2015)
+- Document processing strategies (via templates or controls), and online editing will be favored
+- Coordinated metadata format with EUTRO, mMFR, NPR
+- Delivered a metadata backend to fulfill communication between WP1 and WP4
+- Built a WP1 -> WP4 integration for metadata
+- Have designed a WP4 -> WP1 integration for two-way communication with EUTRO
+- Mapped functional demands of web properties
+- Mapped deployment demands of web properties
+- Demo of registry access platform
+- Demo of basic variable site
+- Demo of back-end management
+- Landed a cross-zone communication infrastructure for mMFR -> WP1 communication
+- Created a document based documentation harvester, eliminating the need for costly "hydration" of EUTRO
+
+**Plans:**
+
+- Submission for approval with infrastructure of cross-zone communication platform & related DevOps
+- Deployment of a local service in secure zone
+- Merging registry access platform with communication platform
+- Integration with mMFR
+- Deployment of basic web properties for iterative development and SEO
+- Lightweight toolset for data editing through metadata backend
+- Interactive editing of documentation live on technical information systems
+- Integration of variable documentation with a per-field Q&A thread on RegistryResearch
+- Two way communication with EUTRO
+
+
+**Responsibility:**
+
+- Technical: Aaron
+- HRR Technical: respective work packages
+- FHI: respective teams/divisions
+
+**Deadlines:**
+
+Awaiting finalization of outstanding points.
+
+Approval from infrastructure and deployment in secure zone are high, blocking, priorities.
+
+
+
+
+
+
+
+
+
+
+
+
 
 ### #6: Online data analysis for researchers pilot
 
