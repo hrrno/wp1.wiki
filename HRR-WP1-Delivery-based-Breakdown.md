@@ -403,9 +403,113 @@ Logical dependencies prioritize this item for WP1, WP4 and WP8.
 
 
 
+
+
 ### #4: Secure remote logon
 
-Logon to a secure facility, through FIEDE.
+Logon to a secure facility, likely through FIEDE.  Creation of this solution has been replaced with integration of a selected solution to enable a better customer experience through our file ordering portal (D5).
+International researchers are a point of discussion, federated login solutions coming into FHI and coming from the Tryggve project may impact plans here.
+
+
+
+#### Delivery content
+
+- Integration into:
+  - technical information systems as needed
+  - health registry ordering sites 
+  - data transfer system
+- Solution for international researchers (if viable)
+- Single-Sign-On for remote logon to systems beyond the analysis platforms
+
+
+#### Interfaces
+
+##### WP1
+
+- G1, G2, G3
+- D1, D2, D3, D5
+
+
+##### HRR
+
+- WP3, WP2, WP4, WP8
+
+##### FHI
+
+- Fag
+- Data Administrators
+
+
+#### Dependencies
+
+
+##### Technical
+
+- Single-sign-on/RegistryResearch
+- Publishing platform targets defined and available
+- Implementation details of logon solution for implementation
+
+##### on HRR
+
+- Login solution selection (FIEDE, probably)
+
+##### on FHI
+
+- AppDev approval & collaboration
+- Infrastructure approval & collaboration
+- Access to relevant web properties
+
+
+##### from WP1
+
+- D6
+
+
+##### from HRR
+
+- WP4: easily updated sensitivity information
+- WP8: universally available categorization tools
+
+
+
+
+#### Plans, Responsibilities, Deadlines
+
+**Status:**
+
+* FEIDE  is a national standard
+* OpenID and Shibboleth are mature and in widespread use
+* International federated logons are in the goals of the Tryggve project
+* National infrastructure (ie TSD and/or LSP), will be used as a starting point
+
+**Plans:**
+
+- Integration of the logon solution into file ordering portals
+- Integration of tools and content outside of analysis platforms with a RegistryResearch logon
+- Detailing how International researchers are impacted by solution selection and analyzing alternatives
+- Following Tryggve and FHIs federated solutions
+
+
+**Responsibility:**
+
+- Technical: Aaron
+- Format selection & international perspective: SEV
+- FHI: respective teams/divisions
+
+**Deadlines:**
+
+Awaiting finalization of outstanding points.
+
+Lead times around integration may be quite large, early action on that front would be prudent.
+
+
+
+
+
+
+
+
+
 
 ### #5: Online research file ordering system
 
