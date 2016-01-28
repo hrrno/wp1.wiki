@@ -298,6 +298,8 @@ Collected and generated metadata will be presented in the [Technical Information
 - NFR: TSD
 - NPR: Volven
 - UiB: Multiple metadata projects
+- Elixir: multiple projects
+- Eustat: multiple projects
 
 
 
@@ -372,6 +374,9 @@ Collected and generated metadata will be presented in the [Technical Information
 - Format validation
 - Comprehensive script creation after total import of FHI & NPR metadata
 - Generation and sharing of a national pre-integrated research database
+- Open processes around editing and updating based on Single-Sign-On: Folksonomies and internal coding systems (ref D1 & D2)
+- Integration into the ontology motor to enable diff management
+- Integration with Volven
 
 
 
@@ -381,11 +386,12 @@ Collected and generated metadata will be presented in the [Technical Information
 - HRR Technical: respective work packages
 - FHI: respective teams/divisions
 
+
 **Deadlines:**
 
-Awaiting finalization of outstanding points.
+Awaiting finalization of outstanding points, and previously approved approach.
 
-Approval from infrastructure and deployment in secure zone are high, blocking, priorities.
+Logical dependencies prioritize this item for WP1, WP4 and WP8.
 
 
 
