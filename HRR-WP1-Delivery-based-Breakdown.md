@@ -417,7 +417,7 @@ International researchers are a point of discussion, federated login solutions c
 - Integration into:
   - technical information systems as needed
   - health registry ordering sites 
-  - data transfer system
+  - data transmission system
 - Solution for international researchers (if viable)
 - Single-Sign-On for remote logon to systems beyond the analysis platforms
 
@@ -527,10 +527,13 @@ User-friendly access to ordering files from multiple registries, request managem
 - Technical information systems: 
   - Shared registry portal
   - Data ordering component(s)
+  - DataUtlevering tools and support
 - Secure zone data handling infrastructure
 - Pseudonymization & identity framework
 - Network Operations Control
 - Data transmission framework
+- Integrated ordering of TSD resources
+- Credit card management
 
 
 #### Interfaces
@@ -543,8 +546,9 @@ User-friendly access to ordering files from multiple registries, request managem
 
 ##### HRR
 
-- WP4 (possibly: as a data subscriber)
+- WP4 (likely: as a data subscriber)
 - WP4 (possibly: as an integrated component)
+- WP8 (likely: as an integrated component)
 - WP8 (possibly: as an integrated component)
 
 ##### FHI
@@ -565,6 +569,8 @@ User-friendly access to ordering files from multiple registries, request managem
 - NPR: infrastructure
 - Datatilsynet
 - REK (possibly)
+- TSD
+
 
 #### Dependencies
 
@@ -589,9 +595,142 @@ User-friendly access to ordering files from multiple registries, request managem
 
 - Design cooperation 
 - Rollout cooperation
-- 
+- Data transmission implementation and operation
+- Backend design cooperation
+- Data utlevering: cooperation, testing, agreement
+- Data utlevering: design, details, information
+- Data utlevering: "filter" terms for ordering
+- Data utlevering: integration with existing systems and routines
+- Approved registry data access framework
+- Infrastructure approval & collaboration
+- AppDev approval
 
-Data transmission
+
+
+#### Plans, Responsibilities, Deadlines
+
+**Status:**
+
+
+- Primary design of key architectural challenges with data transmission and cross-registry installation done
+* An online prototype interface for multiple registries has been constructed and is undergoing refinement
+* Basic variable browser available
+* Cross-browser metadata available
+- Data transmission framework designed, capable of handling NPR (100GB+)
+
+
+**Plans:**
+
+* Tooling will be constructed so to maximize ease of integration in partner projects
+- Submission for approval with infrastructure of cross-zone platform & related DevOps
+- Submission for approval with NPR infrastructure of cross-zone platform & related DevOps
+- Submission for approval from Datatilsynet of cross-zone platform & related DevOps
+- Establishing a physical data transmission network in collaboration with DataUtlevering
+- Integration of orders with backend systems
+- Deployment of internal tools within secure zones
+- Management of DataUtlevering scripts based on D2 and D3
+
+
+**Responsibility:**
+
+- Technical: Aaron
+- FHI: respective teams/divisions
+
+**Deadlines:**
+
+Awaiting finalization of outstanding points.
+
+Key functionality for overall project, core area affecting overall timeliness.  
+
+Major, and delicate, approval chain between FHI, TSD, NPR, and Datatilsynet.  These activities are subsidized by the communication framework from D1, and D3.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+### #6: Online data analysis for researchers pilot
+
+Access to a secure computing resources and analysis tools.  Multiple research gateways are relevant, tools and data from HRR should be available inside them.
+
+Infrastructure has been replaced by e-Infrastrucure.  Issues of disclosure, timeliness, access control, re-identification protection, tooling, customer support, data re-hydration, and data monitoring will be addressed by a point-to-point communication framework that connects the secure analysis environments with our observation and data distribution frameworks. Access to computing resources, data, tools, and lifecycle management will be accessible from a local administration portal.  Software licensing will be used to expand the legal purview of FHI against these deliveries.
+
+Baseline requirements and standardization through container-based deployment, deployment of solutions with cost-free and happy licensing, and HRRs provider model will enable competing institutions to offer their own cloud-based analysis platforms and enable a cost-competitive landscape for researcher projects, while simultaneously allowing for strategic growth of NPR and FHI towards their futures as "kunnskapsentre".  This will address the growing need for "mixed" analysis environments where approved government employees use their specialized knowledge to assist external research groups in collective cost-saving exercises.
+
+The primary goal is to give us a best-of-breed experience while leveraging established ecosystems and toolchains, removing artificial barriers between NPR, FHI, TSD, and other qualified installations.
+
+
+#### Delivery content
+
+
+- Analysis Management Portal
+  - Reference implementation
+  - FHI implementation
+  - Customer support integration
+- Secure environment data management system
+- Secure environment data monitoring system
+
+
+
+#### Interfaces
+
+##### WP1
+
+- D1,D3, D4, D5, D7, D8
+
+##### HRR
+
+- Primary, and most cost-impactful, project goals
+- WP3, WP4, WP8
+
+##### FHI
+
+- Analysis reports (Truc)
+- Infrastructure
+- Fag
+- Data Administrators
+- mMFR
+- Datatilsynet
+- BI solution (possibly...)
+- Sharepoint (likely)
+- Kunnskapssenteret
+
+
+
+#### Dependencies
+
+
+##### Technical
+
+- Cross-platform database access (Oracle, SqlServer, Postgres)
+- WP1 Documentation service
+- WP1 Actor framework
+- Cross-zone communication infrastructure
+- Lab equipment
+
+
+##### on WP1
+
+- D3, D5, D6, D7
+
+##### on HRR
+
+- WP4: import format
+- WP4: variable format
+- WP8: variable format
+- Data quality requirements 
+
+##### on FHI
+
 - Data analysis reports
 - Data analysis report format
 - Documentation "Translation"
@@ -617,25 +756,18 @@ Data transmission
   - Cross-zone communication infrastructure
   - Technical information systems
 
-
 #### Plans, Responsibilities, Deadlines
 
 **Status:**
 
-- Collaborating with mMFR on documentation editing, storage, and retrieval
-- Will investigate synergies with DIP (fall 2015)
-- Document processing strategies (via templates or controls), and online editing will be favored
-- Coordinated metadata format with EUTRO, mMFR, NPR
-- Delivered a metadata backend to fulfill communication between WP1 and WP4
-- Built a WP1 -> WP4 integration for metadata
-- Have designed a WP4 -> WP1 integration for two-way communication with EUTRO
-- Mapped functional demands of web properties
-- Mapped deployment demands of web properties
-- Demo of registry access platform
-- Demo of basic variable site
-- Demo of back-end management
-- Landed a cross-zone communication infrastructure for mMFR -> WP1 communication
-- Created a document based documentation harvester, eliminating the need for costly "hydration" of EUTRO
+* Multiple open source research portals have achieved maturity in various disciplines
+  * These can be curated and pre-pared for researchers to use in various secure computing environments
+* Recreated TSD in the cloud, to enable solution testing
+* Implemented a demo with TSDs supported Research Portal: [Galaxy](https://galaxyproject.org/)
+* Created a basic on analysis tool integration and platform management demo
+* Created a non-functional prototype of the Analysis Management Portal
+
+
 
 **Plans:**
 
@@ -670,13 +802,6 @@ Approval from infrastructure and deployment in secure zone are high, blocking, p
 
 
 
-
-
-
-
-### #6: Online data analysis for researchers pilot
-
-Access to a secure computing resources and analysis tools.  Multiple research gateways could be relevant, tools and data from HRR should be available inside them.
 
 ### #7: Data security protocols for NIPH registries
 
