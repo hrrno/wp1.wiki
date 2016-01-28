@@ -561,6 +561,8 @@ User-friendly access to ordering files from multiple registries, request managem
 - Data Administrators
 - Data utlevering
 - Data analyse
+- IKT Systemer
+- FHI tvers-register arbeid strategi
 
 ##### External
 
@@ -584,7 +586,7 @@ User-friendly access to ordering files from multiple registries, request managem
 - Lab equipment
 - Secure zone data handling infrastructure
 - ProviderModel infrastructure validation
-
+- Isolated network access
 
 ##### on WP1
 
@@ -593,9 +595,9 @@ User-friendly access to ordering files from multiple registries, request managem
 
 ##### on FHI
 
-- Design cooperation 
-- Rollout cooperation
-- Data transmission implementation and operation
+- Design cooperation, general
+- Rollout cooperation, general
+- Data transmission implementation and operation, general
 - Backend design cooperation
 - Data utlevering: cooperation, testing, agreement
 - Data utlevering: design, details, information
@@ -604,6 +606,7 @@ User-friendly access to ordering files from multiple registries, request managem
 - Approved registry data access framework
 - Infrastructure approval & collaboration
 - AppDev approval
+- Legal review of licensing
 
 
 
@@ -685,25 +688,28 @@ The primary goal is to give us a best-of-breed experience while leveraging estab
 
 ##### WP1
 
-- D1,D3, D4, D5, D7, D8
+- D1, D3, D4, D5, D7, D8
 
 ##### HRR
 
-- Primary, and most cost-impactful, project goals
+- Primary project goals with the largest impact on costs and overall delivery to researchers
 - WP3, WP4, WP8
 
 ##### FHI
 
-- Analysis reports (Truc)
 - Infrastructure
-- Fag
 - Data Administrators
-- mMFR
-- Datatilsynet
-- BI solution (possibly...)
-- Sharepoint (likely)
-- Kunnskapssenteret
+- FHI skytjenesteprosjet: SSF
+- FHI forskningsplass prosjket hos TSD
+- FHI sitt skystrategi
+- FHI sitt kunnskapsenter strategi
+- Dataanalyse grupper
 
+
+##### External
+
+- Datatilsynet
+- NPR
 
 
 #### Dependencies
@@ -712,49 +718,23 @@ The primary goal is to give us a best-of-breed experience while leveraging estab
 ##### Technical
 
 - Cross-platform database access (Oracle, SqlServer, Postgres)
+- Cross-zone communication infrastructure
+- Secure zone data handling infrastructure
 - WP1 Documentation service
 - WP1 Actor framework
-- Cross-zone communication infrastructure
 - Lab equipment
-
+- Cloud infrastructure (AWS)
 
 ##### on WP1
 
 - D3, D5, D6, D7
 
-##### on HRR
-
-- WP4: import format
-- WP4: variable format
-- WP8: variable format
-- Data quality requirements 
-
 ##### on FHI
 
-- Data analysis reports
-- Data analysis report format
-- Documentation "Translation"
-- Variable content production
-- Access to variable documentation
 - Infrastructure approval & collaboration
 - AppDev approval
+- Cloud strategy coordination (later)
 
-
-##### from HRR
-
-- WP4: communication bridge
-- WP4: register access
-- WP4: quality data
-- WP4: documentation
-- WP8: documentation
-
-##### from mMFR
-
-- Register access
-- Metadata format
-- Local webservice for publishing
-  - Cross-zone communication infrastructure
-  - Technical information systems
 
 #### Plans, Responsibilities, Deadlines
 
@@ -762,37 +742,40 @@ The primary goal is to give us a best-of-breed experience while leveraging estab
 
 * Multiple open source research portals have achieved maturity in various disciplines
   * These can be curated and pre-pared for researchers to use in various secure computing environments
+  * They are supported by our deployment strategy
 * Recreated TSD in the cloud, to enable solution testing
 * Implemented a demo with TSDs supported Research Portal: [Galaxy](https://galaxyproject.org/)
 * Created a basic on analysis tool integration and platform management demo
 * Created a non-functional prototype of the Analysis Management Portal
+- Created a validated and signed installation framework to address security review issues
+- Created a computing capacity ordering platform for integration with TSD and other cloud providers
+- Created an installation validation framework to enable/disable functionality in the Analysis Portal
 
 
 
 **Plans:**
 
-- Submission for approval with infrastructure of cross-zone communication platform & related DevOps
-- Deployment of a local service in secure zone
-- Merging registry access platform with communication platform
-- Integration with mMFR
-- Deployment of basic web properties for iterative development and SEO
-- Lightweight toolset for data editing through metadata backend
-- Interactive editing of documentation live on technical information systems
-- Integration of variable documentation with a per-field Q&A thread on RegistryResearch
-- Two way communication with EUTRO
+- Coordination of outstanding cloud projects
+- Testing in "FHI Sky"
+- Standardization based on multiple cloud providers
+- Fleshing out the 
+- Agreements with TSD for standardization, required changes, and functionality
+- Two-way communication demo
 
 
 **Responsibility:**
 
 - Technical: Aaron
-- HRR Technical: respective work packages
 - FHI: respective teams/divisions
 
 **Deadlines:**
 
 Awaiting finalization of outstanding points.
 
-Approval from infrastructure and deployment in secure zone are high, blocking, priorities.
+
+Approval at the technical level for this point is dependent on earlier points in the project, but its delicate nature would urge early development.
+
+Significant time should be set off for Datatilsynet and TSD negotiations, as well as integration into FHI operations.
 
 
 
