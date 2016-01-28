@@ -31,6 +31,8 @@ Documentation to be created through the [Metadata Management](#metadata-manageme
 - Analysis reports (Truc)
 - Infrastructure
 - Fag
+- mMFR
+- Single-sign-on/RegistryResearch
 
 
 #### Dependencies
@@ -41,26 +43,57 @@ Documentation to be created through the [Metadata Management](#metadata-manageme
 
 ##### on HRR
 
-- WP4: communication bridge
 - WP4: import format
 - WP4: variable format
 - WP8: variable format
 
 ##### from HRR
 
+- WP4: communication bridge
+- WP4: register access
 - WP4: quality data
 - WP4: documentation
 - WP8: documentation
 
 ##### from mMFR
 
-- 
+- Communication bridge
+- Register access
+- Metadata format
+- Local webservice for publishing
 
-#### Plans, Deadlines, Responsibilities
+
+#### Plans, Responsibilities, Deadlines
+
+Status: 
+
+- Collaborating with mMFR on documentation editing, storage, and retrieval
+- Will investigate synergies with DIP (fall 2015)
+- Document processing strategies (via templates or controls), and online editing will be favored
+- Coordinated metadata format with EUTRO, mMFR, NPR
+- Delivered a metadata backend to fulfill communication between WP1 and WP4
+- Mapped functional demands of web properties
+- Mapped deployment demands of web properties
+- Demo of registry access platform
+- Landed a cross-zone communication infrastructure for mMFR -> WP1 communication
+
+Plans:
+
+- Construction of a local service in secure zone
+- Merging registry access platform 
+- Integration with mMFR
+- Deployment of basic web properties for iterative development and SEO
 
 
-Responsibility
+Responsibility:
 
+- Technical: Aaron
+- HRR Technical: respective work packages
+- FHI: respective teams/divisions
+
+Deadlines:
+
+Awaiting finalization of outstanding points.
 
 
 ### #2: Code harmonization: ICD6-10 and registry
