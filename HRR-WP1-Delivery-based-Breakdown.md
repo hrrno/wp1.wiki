@@ -1,6 +1,9 @@
+## HRR Dependency Overview
+
+![](https://github.com/hrrno/hrr/blob/master/dependency_specified.jpg)
+
 
 ## Deliverables
-
 
 ### #1: Improved data quality and data documentation reports for NIPH registries
 
@@ -24,6 +27,7 @@ Documentation to be created through the [Metadata Management](#metadata-manageme
 
 - G1, G2, G3
 - D2, D3, D5, D6, D9
+- Single-sign-on/RegistryResearch
 
 ##### HRR
 
@@ -36,7 +40,6 @@ Documentation to be created through the [Metadata Management](#metadata-manageme
 - Fag
 - Data Administrators
 - mMFR
-- Single-sign-on/RegistryResearch
 - Datatilsynet
 - BI solution (possibly...)
 - Sharepoint (likely)
@@ -96,7 +99,7 @@ Documentation to be created through the [Metadata Management](#metadata-manageme
 
 #### Plans, Responsibilities, Deadlines
 
-Status: 
+**Status: **
 
 - Collaborating with mMFR on documentation editing, storage, and retrieval
 - Will investigate synergies with DIP (fall 2015)
@@ -113,7 +116,7 @@ Status:
 - Landed a cross-zone communication infrastructure for mMFR -> WP1 communication
 - Created a document based documentation harvester, eliminating the need for costly "hydration" of EUTRO
 
-Plans:
+**Plans:**
 
 - Submission for approval with infrastructure of cross-zone communication platform & related DevOps
 - Deployment of a local service in secure zone
@@ -126,33 +129,120 @@ Plans:
 - Two way communication with EUTRO
 
 
-Responsibility:
+**Responsibility:**
 
 - Technical: Aaron
 - HRR Technical: respective work packages
 - FHI: respective teams/divisions
 
-Deadlines:
+**Deadlines:**
 
 Awaiting finalization of outstanding points.
-Approval from infrastructure and deployment in secure zone are a high, blocking, priority.
+
+Approval from infrastructure and deployment in secure zone are high, blocking, priorities.
 
 
 
-### #2: Code harmonization: ICD6-10 and registry
 
-An attempt at code harmonization, avaiable as a seperate service, or individual published work.
-The harmonization may become its own research project...
+
+
+
+
+
+
+### #2: Code harmonization: ICD6-10 and registry formats
+
+An attempt at code harmonization for ICD-5 to ICD-11, as well as custom registry formats, available as a separate service, or individual published work.
+
+Completion of this deliverable likely involves a longer technical process to harvest and create the mapping(s), followed by an (open?), process lead by qualified personnel for improvement and long term maintenance.
+
 
 #### Delivery content
 
-#### Dependencies
+- Historic coding conversion and validation
+- Integrated cross-walks
+- Technical information systems: 
+  - Coding
+  - Researcher portal
+- Metadata repository
+- Tool repository
+
+
+#### Interfaces
 
 ##### WP1
 
+- D1, D3
+- Single-sign-on/RegistryResearch
+
 ##### HRR
 
-#### Plans, Deadlines, Responsibilities
+- WP4 (peripherally), WP8 (marginally)
+
+##### FHI
+
+- mMFR
+- Other registries with local coding systems
+- Qualified research(ers), depending on approach
+
+
+
+#### Dependencies
+
+
+##### Technical
+
+- Publishing structure
+- Ontology management and comparison infrastructure
+
+
+##### on WP1
+
+- D3, D5, D6, D7
+
+
+##### on FHI
+
+- Raw data for comparison (may require approved research status)
+- Analysis competence 
+- Access to register data for validation (possibly as part of research)
+
+
+#### Plans, Responsibilities, Deadlines
+
+**Status: **
+
+- Carried out analysis of possibilities and market-based solutions
+- Have found historical copies of the ICD coding systems
+
+**Plans:**
+
+
+- OCR scanning of historical documents
+- Comparison of coding systems against register content
+- Create a probabilistic approach to harmonization (depending on credentials required)
+  - Harvest underlying coding systems
+  - Harvest used codes from registers for validation
+  - Collect overlapping data from Norway to create "best guess" mappings
+  - Internal quality assurance
+  - Open and publish for improvement from researcher world wide
+
+
+**Responsibility:**
+
+- Technical: Aaron
+- FHI, depending on approach: register workers, mMFR, qualified researchers/analysts 
+
+**Deadlines:**
+
+Awaiting finalization of outstanding points.
+
+Harmonization of the ICD codes is less critical than establishing underlying infrastructure, so it has not been prioritized.  Lead times for requesting data access should be considered if a more "formal" research design is taken, or we are unable to fast-track data access requests.
+
+
+
+
+
 
 
 ### #3: Registry metadata available to researchers
