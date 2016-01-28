@@ -11,9 +11,12 @@ Documentation to be created through the [Metadata Management](#metadata-manageme
 - Technical information systems: 
   - Variables
   - Coding
+  - Researcher portal
 - Metadata repository
 - Document repository
-- Research portal(s)
+- Integration with: Research portals
+- Integration with: Analysis environments
+
 
 #### Interfaces
 
@@ -24,15 +27,20 @@ Documentation to be created through the [Metadata Management](#metadata-manageme
 
 ##### HRR
 
-- WP4, WP8
+- WP3, WP4, WP8
 
 ##### FHI
 
 - Analysis reports (Truc)
 - Infrastructure
 - Fag
+- Data Administrators
 - mMFR
 - Single-sign-on/RegistryResearch
+- Datatilsynet
+- BI solution (possibly...)
+- Sharepoint (likely)
+
 
 
 #### Dependencies
@@ -46,6 +54,16 @@ Documentation to be created through the [Metadata Management](#metadata-manageme
 - WP4: import format
 - WP4: variable format
 - WP8: variable format
+- Data quality requirements 
+
+##### on FHI
+
+- Data analysis reports
+- Data analysis report format
+- Documentation "Translation"
+- Variable content production
+- Access to variable documentation
+
 
 ##### from HRR
 
@@ -57,10 +75,11 @@ Documentation to be created through the [Metadata Management](#metadata-manageme
 
 ##### from mMFR
 
-- Communication bridge
 - Register access
 - Metadata format
 - Local webservice for publishing
+  - Cross-zone communication infrastructure
+  - Technical information systems
 
 
 #### Plans, Responsibilities, Deadlines
@@ -72,17 +91,29 @@ Status:
 - Document processing strategies (via templates or controls), and online editing will be favored
 - Coordinated metadata format with EUTRO, mMFR, NPR
 - Delivered a metadata backend to fulfill communication between WP1 and WP4
+- Built a WP1 -> WP4 integration for metadata
+- Have designed a WP4 -> WP1 integration for two-way communication with EUTRO
 - Mapped functional demands of web properties
 - Mapped deployment demands of web properties
 - Demo of registry access platform
+- Demo of site
+- Demo of back-end management
 - Landed a cross-zone communication infrastructure for mMFR -> WP1 communication
 
 Plans:
 
+- Submission for approval with infrastructure of cross-zone communication platform & related DevOps
 - Construction of a local service in secure zone
 - Merging registry access platform 
 - Integration with mMFR
 - Deployment of basic web properties for iterative development and SEO
+- Lightweight toolset for data editing through metadata backend
+- Interactive editing of documentation live on technical information systems
+- Integration of variable documentation with a per-field Q&A thread on RegistryResearch
+- Two way communication with EUTRO
+
+
+  
 
 
 Responsibility:
