@@ -1,37 +1,10 @@
-• Beskrivelse av innholdet i din del av leveranser
-• Beskrivelse av grensesnitt mot andre leveranser i WP1 og avhengigheter 
-• Beskrivelse av grensesnitt mot andre arbeidspakker og avhengigheter til din leveranse
-• Planer med tidsfrister og ansvar
-
-
-#### Delivery content
-
-#### Interfaces
-
-##### WP1
-
-##### HRR
-
-
-#### Dependencies
-
-##### WP1
-
-##### HRR
-
-#### Plans, Deadlines, Responsibilities
-
-
-
-
-
 
 ## Deliverables
 
 
 ### #1: Improved data quality and data documentation reports for NIPH registries
 
-Documentation to be created through the [Metadata Management](#metadata-management) system, documentation to be displayed through the [Technical Information System](#technical-information-system)
+Documentation to be created through the [Metadata Management](#metadata-management) system, documentation to be displayed through the [Technical Information System](#technical-information-system), content shared with EUTRO and NPR, content harvested from NIPH systems.
 
 #### Delivery content
 
@@ -40,24 +13,46 @@ Documentation to be created through the [Metadata Management](#metadata-manageme
   - Coding
 - Metadata repository
 - Document repository
+- Research portal(s)
 
 #### Interfaces
 
 ##### WP1
 
+- G1, G2, G3
 - D2, D3, D5, D6, D9
 
 ##### HRR
 
 - WP4, WP8
 
+##### FHI
+
+- Analysis reports (Truc)
+- Infrastructure
+- Fag
+
+
 #### Dependencies
 
-##### WP1
+##### on WP1
 
-- 
+- D3, D5, D6, D7
 
-##### HRR
+
+##### from HRR
+
+- WP4: quality data
+- WP4: documentation
+- WP8: documentation
+##### from HRR
+
+- WP4: quality data
+- WP4: documentation
+- WP8: documentation
+
+
+
 
 #### Plans, Deadlines, Responsibilities
 
@@ -112,4 +107,4 @@ Expand the [Metadata Management](#metadata-management) system, or harvesting of 
 
 ### #10: Common protocols for validation studies
 
-Protocols for sharing validation studies across medical quality registers.  Leveraging concession and linking framework, along with PIPE, should provide a simplified mechanism to initiate validation studies.
+Protocols for sharing validation studies across medical quality registers.  Leveraging concession and linking framework, along with PIPE, should provide a simplified mechanism to initiate validation studies.'
