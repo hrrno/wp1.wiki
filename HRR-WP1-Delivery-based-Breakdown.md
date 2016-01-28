@@ -45,6 +45,16 @@ Documentation to be created through the [Metadata Management](#metadata-manageme
 
 #### Dependencies
 
+
+##### Technical
+
+- Cross-platform database access (Oracle, SqlServer, Postgres)
+- WP1 Documentation service
+- WP1 Actor framework
+- Cross-zone communication infrastructure
+- Lab equipment
+
+
 ##### on WP1
 
 - D3, D5, D6, D7
@@ -63,6 +73,8 @@ Documentation to be created through the [Metadata Management](#metadata-manageme
 - Documentation "Translation"
 - Variable content production
 - Access to variable documentation
+- Infrastructure approval & collaboration
+- AppDev approval
 
 
 ##### from HRR
@@ -96,24 +108,22 @@ Status:
 - Mapped functional demands of web properties
 - Mapped deployment demands of web properties
 - Demo of registry access platform
-- Demo of site
+- Demo of basic variable site
 - Demo of back-end management
 - Landed a cross-zone communication infrastructure for mMFR -> WP1 communication
+- Created a document based documentation harvester, eliminating the need for costly "hydration" of EUTRO
 
 Plans:
 
 - Submission for approval with infrastructure of cross-zone communication platform & related DevOps
-- Construction of a local service in secure zone
-- Merging registry access platform 
+- Deployment of a local service in secure zone
+- Merging registry access platform with communication platform
 - Integration with mMFR
 - Deployment of basic web properties for iterative development and SEO
 - Lightweight toolset for data editing through metadata backend
 - Interactive editing of documentation live on technical information systems
 - Integration of variable documentation with a per-field Q&A thread on RegistryResearch
 - Two way communication with EUTRO
-
-
-  
 
 
 Responsibility:
@@ -125,6 +135,8 @@ Responsibility:
 Deadlines:
 
 Awaiting finalization of outstanding points.
+Approval from infrastructure and deployment in secure zone are a high, blocking, priority.
+
 
 
 ### #2: Code harmonization: ICD6-10 and registry
