@@ -6,6 +6,13 @@
 
 #### Delivery content
 
+#### Interfaces
+
+##### WP1
+
+##### HRR
+
+
 #### Dependencies
 
 ##### WP1
@@ -28,9 +35,27 @@ Documentation to be created through the [Metadata Management](#metadata-manageme
 
 #### Delivery content
 
+- Technical information systems: 
+  - Variables
+  - Coding
+- Metadata repository
+- Document repository
+
+#### Interfaces
+
+##### WP1
+
+- D2, D3, D5, D6, D9
+
+##### HRR
+
+- WP4, WP8
+
 #### Dependencies
 
 ##### WP1
+
+- 
 
 ##### HRR
 
