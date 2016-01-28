@@ -247,7 +247,152 @@ Harmonization of the ICD codes is less critical than establishing underlying inf
 
 ### #3: Registry metadata available to researchers
 
-Collected and generated metadata will be presented in the [Technical Information System](#technical-information-system), EUTRO, and directly available from the [Metadata Repository](#metadata-repository).
+Collected and generated metadata will be presented in the [Technical Information System](#technical-information-system), EUTRO, and directly available from the [Metadata Repository](#metadata-repository).  Tooling will allow the repository to be re-located to local machines, secure zones, hospitals, etc.
+
+
+#### Delivery content
+
+- Technical information systems: 
+  - Variables
+  - Coding
+  - Researcher portal
+  - Registry research portal
+- Metadata repository
+- Document repository
+- Integration with: EUTRO
+- Integration with: Research portals
+- Integration with: Analysis environments
+- Integration with: Institutions, individuals, researchers
+
+
+#### Interfaces
+
+##### WP1
+
+- G1, G2, G3
+- D1, D2, D5, D6, D7, D8, D9
+- Single-sign-on/RegistryResearch
+
+##### HRR
+
+- WP2, WP3, WP4, WP8
+
+##### FHI
+
+- IKT systems
+- Infrastructure
+- Fag
+- Data Administrators
+- Data analyse 
+- Qualified researchers
+
+
+#### Dependencies
+
+
+##### Technical
+
+- Publishing platform
+- Publishing targets defined & integrated
+- Cross-platform database access (Oracle, SqlServer, Postgres)
+- WP1 Documentation service 
+- WP1 Actor framework
+- Cross-zone communication infrastructure
+- Lab equipment [practical display and management, not functional]
+
+
+##### on WP1
+
+- D3, D5, D6, D7
+
+##### on HRR
+
+- WP4: import format
+- WP4: variable format
+- WP8: variable format
+- Data quality requirements 
+
+##### on FHI
+
+- Data analysis reports
+- Data analysis report format
+- Documentation "Translation"
+- Variable content production
+- Access to variable documentation
+- Infrastructure approval & collaboration
+- AppDev approval
+
+
+##### from HRR
+
+- WP4: communication bridge
+- WP4: register access
+- WP4: quality data
+- WP4: documentation
+- WP8: documentation
+
+##### from mMFR
+
+- Register access
+- Metadata format
+- Local webservice for publishing
+  - Cross-zone communication infrastructure
+  - Technical information systems
+
+
+#### Plans, Responsibilities, Deadlines
+
+**Status: **
+
+- Collaborating with mMFR on documentation editing, storage, and retrieval
+- Will investigate synergies with DIP (fall 2015)
+- Document processing strategies (via templates or controls), and online editing will be favored
+- Coordinated metadata format with EUTRO, mMFR, NPR
+- Delivered a metadata backend to fulfill communication between WP1 and WP4
+- Built a WP1 -> WP4 integration for metadata
+- Have designed a WP4 -> WP1 integration for two-way communication with EUTRO
+- Mapped functional demands of web properties
+- Mapped deployment demands of web properties
+- Demo of registry access platform
+- Demo of basic variable site
+- Demo of back-end management
+- Landed a cross-zone communication infrastructure for mMFR -> WP1 communication
+- Created a document based documentation harvester, eliminating the need for costly "hydration" of EUTRO
+
+**Plans:**
+
+- Submission for approval with infrastructure of cross-zone communication platform & related DevOps
+- Deployment of a local service in secure zone
+- Merging registry access platform with communication platform
+- Integration with mMFR
+- Deployment of basic web properties for iterative development and SEO
+- Lightweight toolset for data editing through metadata backend
+- Interactive editing of documentation live on technical information systems
+- Integration of variable documentation with a per-field Q&A thread on RegistryResearch
+- Two way communication with EUTRO
+
+
+**Responsibility:**
+
+- Technical: Aaron
+- HRR Technical: respective work packages
+- FHI: respective teams/divisions
+
+**Deadlines:**
+
+Awaiting finalization of outstanding points.
+
+Approval from infrastructure and deployment in secure zone are high, blocking, priorities.
+
+
+
+
+
+
+
+
+
+
 
 ### #4: Secure remote logon
 
