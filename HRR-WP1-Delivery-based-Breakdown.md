@@ -1054,10 +1054,194 @@ Development of identity solutions and related network operations are time consum
 
 
 
+
 ### #9: Expand data quality and data documentation to all central registries
 
 Expand the [Metadata Management](#metadata-management) system, or harvesting of data to the [Metadata Repository](#metadata-repository), so that all central registers can be represented in EUTRO and other repositories.
 
+
+#### Delivery content
+
+- Expansion of data quality and reporting solutions to all central health registers
+
+
+#### Interfaces
+
+##### WP1
+
+- G1, G2, G3
+- D1, D3, D4, D5, D6, D7, D8
+- Single-sign-on/RegistryResearch
+
+##### HRR
+
+- WP3, WP4, WP8
+
+##### FHI
+
+- Infrastructure
+- Fag
+- Data Administrators
+
+
+
+#### Dependencies
+
+
+##### Technical
+
+- Mature and approved solutions from D1, D5, D6, D7, and D8
+
+
+##### on WP1
+
+- D1, D5, D6, D7, and D8 (logical, not functional)
+
+
+
+##### on FHI
+
+- Mature and approved solutions from D1, D5, D6, D7, and D8
+
+
+##### from HRR
+
+- WP4: data subscription
+
+
+
+#### Plans, Responsibilities, Deadlines
+
+**Status:**
+
+* Metadata document formats of registry teams have been assesed 
+* Tooling has been created to inject 'metadata' into (some of) those documents
+* Document consumption has begun, metadata systems being expanded to handle coding as well
+* DÅRs full metadata set has been consumed, coding incoming
+* NPRs document format should allow for injestion of all their registries at the same time
+* A key reusable shared solution has been identified which may provide a shared variable analysis platform (in R), for data analysts and fulfills key requests for data quality reports and ongoing upgrades from partner projects
+
+
+
+**Plans:**
+
+- Finalization of dependent deliveries in WP1
+- Approval of solution for use with central registries and through Datatilsynet
+
+
+**Responsibility:**
+
+- Technical: Aaron
+
+
+**Deadlines:**
+
+Awaiting finalization of outstanding points.
+
+Approval from infrastructure and deployment in secure zone are high, blocking, priorities.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ### #10: Common protocols for validation studies
 
 Protocols for sharing validation studies across medical quality registers.  Leveraging concession and linking framework, along with PIPE, should provide a simplified mechanism to initiate validation studies.'
+
+With a mature structure metadata framework, analysis reports, data collection, and secure communication framework this deliverable could take a generic cross-register form.  Alternatively this may be seen as a pure 'fag' task and has therefore been postponed until later analysis and framework maturity guide its completion.
+
+
+#### Delivery content
+
+- Technical information systems: 
+  - Validation
+  - Analysis Reports
+- Integration with: File Ordering (possibly)
+- Integration with: External secure environments
+
+
+#### Interfaces
+
+##### WP1
+
+- G3
+- D1, D2, D3, D4, D5, D6, D7, D8, D9
+- Single-sign-on/RegistryResearch (possibly)
+
+##### HRR
+
+- WP3, WP4, WP8
+
+##### FHI
+
+- Analysis reports (Truc)
+- Infrastructure
+- Fag
+- Data Administrators
+- Datatilsynet
+
+
+
+#### Dependencies
+
+
+##### Technical
+
+- Finalization of dependent deliveries in WP1
+
+
+##### on WP1
+
+- D1, D2, D3, D4, D5, D6, D7, D8, D9
+
+##### on HRR
+
+- All dependent deliveries to WP1
+
+##### on FHI
+
+- Approval of dependent deliveries of WP1
+
+
+#### Plans, Responsibilities, Deadlines
+
+**Status:**
+
+* Protocol development is either a purely 'fagelig' task, or something solved much easier as HRR matures
+ * Cross secure zone, standardized, data quality toolchains may provide a straightforward means of supporting all validation studies
+* As such: pt 10 has been indefinitely postponed
+
+**Plans:**
+
+- Further maturation of related WP1 deliverables
+- Review of task against framework and 'faglige' possibilities
+
+
+**Responsibility:**
+
+- Technical: Aaron
+- HRR Technical: respective work packages
+- FHI: respective teams/divisions
+
+**Deadlines:**
+
+Awaiting finalization of outstanding points.
+
+
+
+
+
+
+
