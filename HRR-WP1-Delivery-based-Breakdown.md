@@ -923,6 +923,137 @@ Awaiting finalization of outstanding points.
 
 Protocols governing the linking of registers.  The concession framework will allow access management across multiple geographic registers.  Pure psuedonymized registers with appropriately detailed metadata, under the PIPE framework, will provide a clear framework for secure asynchronous linking.
 
+Long-term storage, dispersed identities, complex pseudonym keys, and privacy by design are core components of secure auto-linking across registries.  Consideration has been paid to long-term data exchange with quality registers.
+
+
+#### Delivery content
+
+- Shared FHI baseline identity solution
+- Distributed identity management platform
+- Distributed identity tumbler
+- Secure linkage areas
+- Secure linkage description & documentation framework (possibly - depends on approval process)
+- Technical information systems: 
+  - Concession framework
+  - Status managagement
+  - Deployed content management
+- Integration with: Research portals
+- Integration with: Analysis environments
+- Integration with: Healthregister sites (FHI and non-FHI)
+
+
+#### Interfaces
+
+##### WP1
+
+- G1, G2, G3
+- D1, D3, D4, D5, D6, D7, D10
+
+##### HRR
+
+- WP3, WP4
+
+##### FHI
+
+- Registry systems
+- Infrastructure
+- Fag (DataUtlevering)
+- Data Administrators
+
+
+##### External
+
+- Datatilsynet
+- NPR
+- Helse SørVest
+- Forsvarsdepart (?)
+
+
+
+#### Dependencies
+
+
+##### Technical
+
+- Lab equipment
+- Container based deployment platform
+- Secure transmission solution
+- Distributed secure database platform
+- WP1 Documentation service
+- WP1 Actor framework
+- Cross-zone communication infrastructure
+
+
+
+##### on WP1
+
+- D3, D6, D7
+
+
+##### on FHI
+
+- Registry access
+- Data Administrators
+- Fag (Data utlevering)
+- Infrastructure approval & collaboration
+- AppDev approval
+
+
+##### from HRR
+
+- WP4: data subscription (possibly)
+
+
+
+#### Plans, Responsibilities, Deadlines
+
+**Status:**
+
+* A secure linkage framework has been constructed
+* Analysis of the architecture and solutions of industry leaders has been carried out 
+* Tooling has been constructed to allow linkage across pseudonymized registers
+* A key interface has been defined in mMFR allowing unified identity operations on central registries
+  * pseudonymized identities can be retroavticely applied to pre-existing registries
+* A cross-registry data transmission and manipulation framework created and deployed
+ * Container based isolated runtime environments that offer secure data handling areas and varifiable infrastructure components
+ * A cryptographically signed declarative infrastructure framework has been built for node verification
+* Dynamic system-to-system, secure-zone to secure-zone, communication framework is nearing testing in FHIs secure environments
+ 
+
+
+**Plans:**
+
+- Finalize identity key solution
+- Construct and deploy distributed identity platform
+- Construct and deploy secure linkage area
+- Display validation & conformance documentation
+- Approval through FIH, NPR, Datatilsynet
+- Consideration of a secure public private hybrid cloud infrastructure
+- Consideration of unique archiving possibilities 
+- Consideration of retroactive data management policies
+
+
+**Responsibility:**
+
+- Technical: Aaron
+- FHI: respective teams/divisions
+
+**Deadlines:**
+
+Awaiting finalization of outstanding points.
+
+
+Development of identity solutions and related network operations are time consuming, error prone, and unsuited to repeated mixing with other tasks.  Blocking of this critical area of development impacts the overall timeplan of the project, as well as gross strategic capability.
+
+
+
+
+
+
+
+
+
+
 ### #9: Expand data quality and data documentation to all central registries
 
 Expand the [Metadata Management](#metadata-management) system, or harvesting of data to the [Metadata Repository](#metadata-repository), so that all central registers can be represented in EUTRO and other repositories.
