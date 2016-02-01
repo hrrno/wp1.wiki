@@ -786,9 +786,138 @@ Significant time should be set off for Datatilsynet and TSD negotiations, as wel
 
 
 
+
+
 ### #7: Data security protocols for NIPH registries
 
-Protocols governing the data security for the NIPH registries on the HRR infrastructure.  Best-of-breed solutions require pure pseudonymized operations and consistent data operations.  Information security, PIPE, and our concession framework will cooperate to ensure provable data security. 
+Protocols governing the data security for the NIPH registries on the HRR infrastructure in the context of linkage, transfer, analysis, and lifecycle management.  Best-of-breed solutions require pure pseudonymized operations and consistent data operations in order to fulfil the main project goals.  
+
+Information security, PIPE, and our concession framework will cooperate to ensure provable data security. The linking, manipulating, storage, and transfer of data across secure zones, onto NRC e-Infrastructure, and onto approved archive destinations will govern the security work of this deliverable.
+
+
+#### Delivery content
+
+- Security protocols 
+- Encryption protocols
+- Identity protocols
+- Transfer protocols
+- Archive protocols
+- Secure deployment framework
+  - Integration with: Research portals
+  - Integration with: Analysis environments
+  - Integration with: Communication framework
+- Verification framework
+  - Integration with: Research portals
+  - Integration with: Analysis environments
+  - Integration with: Communication framework
+
+
+
+#### Interfaces
+
+##### WP1
+
+- G1, G2
+- D1, D2, D3, D4, D5, D6, D8, D9, D10
+
+
+##### HRR
+
+- WP3, WP4, WP8
+
+##### FHI
+
+- Analysis reports (Truc)
+- Infrastructure
+- Fag
+- Data Administrators
+- Datatilsynet
+- IKT system utviklere
+
+
+
+#### Dependencies
+
+
+##### Technical
+
+
+- WP1 Documentation service
+- WP1 Actor framework
+- Mature technical design
+
+
+##### on WP1
+
+- Analysis & design of:
+  - D1, D3, D4, D5, D6, D8, D9, D10
+
+
+##### on HRR
+
+- WP3: validation of protocol selection
+- WP3: validation of identity management solution
+
+
+##### on FHI
+
+- Infrastructure approval of key elements
+- AppDev approval
+
+
+##### from HRR
+
+- WP4: all communication
+- WP8: all communication
+
+##### from mMFR
+
+- all communication
+
+#### Plans, Responsibilities, Deadlines
+
+**Status:**
+
+* Pseudonymization, as a information security best practice, has been incorporated into the design of the mMFR
+* At-rest and in-transit data security will see marginal improvements
+* The secure [PIPE](http://academypublisher.com/jsw/vol03/no02/jsw03022332.pdf) model will be used as a data sharing and security model that supports privacy by design
+  * Explicitly shared data subsets, multi-party consent, and shared cryptographic key management
+  * A threshold scheme will be applied to data-sharing partners for key and data recoverability
+  * Support for cross-register re-identification of data under strictly controlled conditions
+* Retroactive data operations to protect data post-release are being considered
+* Secure data transfer framework established
+  * High volume data services identified and designed following the Open Science Foundations principles for next-gen research infrastructures 
+
+
+**Plans:**
+
+- Finalization of cross-registry "identity keys"
+- Approval of key elements of HRR infrastructure
+- Development of documentation services for standardization approval
+- Deployment of auto-documentation for transparency and standardization
+- Approval through Datatilsynet
+
+
+
+**Responsibility:**
+
+- Technical: Aaron
+- FHI: respective teams/divisions
+
+**Deadlines:**
+
+Awaiting finalization of outstanding points.
+
+
+
+
+
+
+
+
+
+
+
 
 ### #8: Data registry linkage protocols
 
